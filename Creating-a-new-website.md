@@ -12,6 +12,7 @@ In top right corner click 'new website' link and fill in the website name (e.g. 
 ![alt tag] (http://codescms.com/imgs/new_website.png)
 
 You should see this once you are done:
+
 ![alt tag] (http://codescms.com/imgs/new_website1.png)
 
 What it does is:
@@ -22,27 +23,37 @@ What it does is:
 
 3. it will copy the core of the system into that folder and will provide you with the following folder structure:
 
+```
 /admin
-
 /assets
-
 /class
-
 /templates
-
 /templates_c
-
 header.php
+```
+**admin** folder is where all the CMS UI is located 
 
-//TODO: explain folders
+**assets** is where you store your CSS, javascript and images
+
+**class** folder is where the main PHP functionality lives (db, base classes, classes inherited from base ones, smarty template system and _includes_ folder with environment settings and all files to be included)
+
+**templates** is for [smarty](http://www.smarty.net/) html templates 
+
+**templates_c** should not be touched manually, this gets generated automatically by smarty from templates
 
 
 Accessing http://localhost/testwebsite.com/admin should show you the admin area access window:
 
-To get in enter:
+![alt tag] (http://codescms.com/imgs/admin_area.png)
+
+To get in use:
+```
 u: admin
 p: qwerty
-You should see the empty admin area system with only 1 section:
+```
 
+You should see the empty admin area system with only one Settings section:
+
+![alt tag] (http://codescms.com/imgs/admin_area_settings.png)
 
 [Next step]() will describe how to start adding pages to the website.
