@@ -56,4 +56,6 @@ You should see the empty admin area system with only one Settings section:
 
 ![alt tag] (http://codescms.com/imgs/admin_area_settings.png)
 
-[Next step]() will describe how to start adding pages to the website.
+You have successfully created a website and you have a CMS for it, time to add pages.
+
+[Next step]() will describe how to do it.
