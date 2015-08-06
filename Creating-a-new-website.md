@@ -13,7 +13,7 @@ In top right corner click 'new website' link and fill in the website name (e.g. 
 
 You should see this once you are done:
 
-![alt tag] (http://codescms.com/imgs/new_website1.png)
+![alt tag] (http://codescms.com/imgs/new_website2.png)
 
 What it does is:
 
