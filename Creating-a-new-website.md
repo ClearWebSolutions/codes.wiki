@@ -56,6 +56,6 @@ You should see the empty admin area system with only one Settings section:
 
 ![alt tag] (http://codescms.com/imgs/admin_area_settings.png)
 
-You have successfully created a website and you have a CMS for it, time to add pages.
+You have successfully created a website and you have a CMS for it, time to add pages, but before that you need to convert your existing HTML templates to smarty.
 
-[Next step]() will describe how to do it.
+[Next step](https://github.com/ClearWebSolutions/codes/wiki/HTML-templates-setup) will describe how to do it.
