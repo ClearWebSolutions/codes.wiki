@@ -7,9 +7,9 @@ header.tpl
 index.tpl
 footer.tpl
 ```
-Simply breakdown your html files into these 3 files and paste parts there.
-This way you can create multiple pages with index.tpl template and header and footer would be the same.
-On top of that you can create new templates with same footer and header e.g. you can call one as product_details.tpl
-for the page that lists details of your product, or user_setting.tpl etc.
+Simply breakdown your html files into these 3 or more parts (header, main and footer) and paste parts to the appropriate templates. header.tpl and footer.tpl are the required ones, others are of your choice.
+This way you can create multiple pages with your template(e.g. index.tpl) template and header and footer would be the same.
+On top of that you can create new templates with same footer and header. 
+Example: you can call one as product_details.tpl for the page that lists details of your product, or user_setting.tpl etc.
 
-Whole purpose of doing that is to make footer and header reusable and make sure that the header is holding the code that needs to be there for the proper functioning of the default codes functionality.
+Whole purpose of doing that is to make footer and header reusable and make sure that the header is holding the code that needs to be there for the proper functioning of the default codesCMS functionality.
