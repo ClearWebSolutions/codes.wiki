@@ -1,0 +1,1 @@
+![tag alt](http://codescms.com/imgs/architecture.png)
