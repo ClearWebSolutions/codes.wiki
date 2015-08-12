@@ -13,3 +13,5 @@ On top of that you can create new templates with same footer and header.
 Example: you can call one as product_details.tpl for the page that lists details of your product, or user_setting.tpl etc.
 
 Whole purpose of doing that is to make footer and header reusable and make sure that the header is holding the code that needs to be there for the proper functioning of the default codesCMS functionality.
+
+Once you've created a few templates, you are ready to [add pages](https://github.com/ClearWebSolutions/codes/wiki/Adding-pages) that would be using them.
