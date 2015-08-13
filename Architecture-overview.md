@@ -16,7 +16,7 @@ So the development of website usually goes like this:
 I assume you have first 2 covered, the rest gets taken care of by codes.
 Once you create a page in codes and assign a template to it you are able to add modules to that page.
 From simple modules like Content, to much more complex like Complex Objects management.
-So once you created a page and added a module, during the module adding process the system does 3 things:
+So once you created a page and added a module, during the module adding process the system does 4 things:
 * creates database to store data, depending on the module and structure
 * creates/adds the appropriate base classes to manage this data that you can inherit from for any custom functionality
 * creates CMS page to manage this data with nice interface easy to use and understand by anyone
