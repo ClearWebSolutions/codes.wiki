@@ -10,10 +10,9 @@ If you've gone through the installation instructions that could be seen on the [
 * [HTML templates setup] (https://github.com/ClearWebSolutions/codes/wiki/HTML-templates-setup)
 * [Adding a page to the website] (https://github.com/ClearWebSolutions/codes/wiki/Adding-page-to-the-website)
 * [Adding modules] (https://github.com/ClearWebSolutions/codes/wiki/Adding-modules)
-* Admin area of the website, it's custom CMS
 
 You know how to use the system now.
-Below is the detailed overview of the 6 modules that come with it.
+Below is the detailed overview of the 6 modules that come with it on the example of creating some custom online store.
 
 * Modules list and description
 * Categories
