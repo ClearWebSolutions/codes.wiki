@@ -4,7 +4,7 @@ Goto Master Area associated with your website:
 
 ![alt tag](http://codescms.com/imgs/new_website2.png)
 
-In the right column with 'Pages' title click the + you'll see the popup
+In the right column with 'Pages' title click the '+' icon, you'll see a popup
 
 ![alt tag](http://codescms.com/imgs/add_page.png)
 
