@@ -45,10 +45,42 @@ Now lets go to the actual index.php page and see how the gallery was added there
 You can see that it didn't interfere with your page's design and it just added a semi-transparent bubble with the images we just uploaded. The bubble is an important concept that allows to inject CMS parts to the template code and not interfere with your design.
 
 To put those images to your page just open the templates/codes/home_gallery.tpl and copy paste the part related to displaying images right into your template.
+Below is the code responsible for listing your gallery images. You can see that even the variable name is same as the gallery name you entered in the Master Area.
+```
+{section name=i loop=$home_gallery->imgs|@count}
+   <a href="{$home_gallery->imgs[i].url.full}" rel="gallery" class="fancybox" title="{$home_gallery->imgs[i].title}"><img src="{$home_gallery->imgs[i].url.admin}" border="0"/></a>
+{/section}
+```
+You can see that the image urls are available through the $home_gallery object with prefixes:
+'$home_gallery->imgs[i].url.full' of course if you'll use '$home_gallery->imgs[i].url.wide' you'll see the wide version we created in Master Area.
 
+Once you have put the code into your own template you can remove the gallery bubble by commenting it out in header.tpl :
 
-Remove the gallery bubble by commenting it out in header.tpl
+```
+<div class="codes">
+	{if $page=='index'}{include file='codes/home_gallery.tpl'}{/if}
+</div>
+```
 
-This is it, you are done. Spend more time developing things that are unique and don't waste any more time developing CMS use codes, hope you'll enjoy it!
+If you'll open your index.php where we were adding this module you'll see 2 lines of code were added to create the $home_gallery object and pass it to the smarty template.
+
+```
+<?php
+include("header.php");
+
+$smarty->assign("page","index");
+
+$home_gallery = new Gallery(1);
+$smarty->assign_by_ref("home_gallery", $home_gallery);
+
+$smarty->display("index.tpl");
+?>
+```
+
+This is it, you are done. 
+
+Main purpose of this system was to tremendously speed up the common tasks you are dealing while developing websites with managed content. Spend more time developing things that are unique and don't waste any more time developing things that are obvious. 
+
+Use codes, hope you enjoy it!
 
 
