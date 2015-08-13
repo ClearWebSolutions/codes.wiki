@@ -42,7 +42,7 @@ Now lets go to the actual index.php page and see how the gallery was added there
 
 You can see that it didn't interfere with your page's design and it just added a semi-transparent bubble with the images we just uploaded. The bubble is an important concept that allows to inject CMS parts to the template code and not interfere with your design.
 
-To put those images to your page just open the templates/codes/gallery.tpl and copy paste the part related to displaying images right into your template.
+To put those images to your page just open the templates/codes/home_gallery.tpl and copy paste the part related to displaying images right into your template.
 
 
 Remove the gallery bubble by commenting it out in header.tpl
