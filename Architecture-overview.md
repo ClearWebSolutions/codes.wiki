@@ -26,4 +26,4 @@ design and you don't need to adjust any of your HTML/CSS code to fit in. It's th
 
 All of this is explained in more detail in [this wiki](https://github.com/ClearWebSolutions/codes/wiki), but this should give you the idea behind the system concepts.
 
-Probably I'll add a video later to make it way more easier to understand.
+Probably I'll add a video later to make it even easier to understand.
