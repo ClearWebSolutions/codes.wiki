@@ -1,9 +1,11 @@
 # Welcome to the codes wiki!
 
 This wiki explains in detail how to create a website using codes system.
-So if you've gone through the installation instructions that could be seen on the [github page of the project](http://www.codescms.com) lets concentrate on the process flow.
 
-* [Architecture overview] (https://github.com/ClearWebSolutions/codes/wiki/Architecture-overview)
+Please read the [architecture overview] (https://github.com/ClearWebSolutions/codes/wiki/Architecture-overview) as it gives the main concepts behind system architecture.
+
+If you've gone through the installation instructions that could be seen on the [github page of the project](http://www.codescms.com) lets concentrate on the process flow.
+
 * [Creating a new website] (https://github.com/ClearWebSolutions/codes/wiki/Creating-a-new-website)
 * [HTML templates setup] (https://github.com/ClearWebSolutions/codes/wiki/HTML-templates-setup)
 * [Adding a page to the website] (https://github.com/ClearWebSolutions/codes/wiki/Adding-page-to-the-website)
@@ -11,7 +13,7 @@ So if you've gone through the installation instructions that could be seen on th
 * Admin area of the website, it's custom CMS
 
 You know how to use the system now.
-Below is the detailed overview of the 6 modules that come with a system.
+Below is the detailed overview of the 6 modules that come with it.
 
 * Modules list and description
 * Categories
