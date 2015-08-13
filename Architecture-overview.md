@@ -24,6 +24,6 @@ So once you created a page and added a module, during the module adding process 
 A bubble concept is just a template included on the page during adding the module. It doesn't interfere with your
 design and you don't need to adjust any of your HTML/CSS code to fit in. It's the other way around, you just copy the data and fit it in your template, then delete the include line from template.
 
-All of this is explained in more detail in the [wiki](https://github.com/ClearWebSolutions/codes/wiki), but this should give you the idea behind the system concepts.
+All of this is explained in more detail in [this wiki](https://github.com/ClearWebSolutions/codes/wiki), but this should give you the idea behind the system concepts.
 
 Probably I'll add a video later to make it way more easier to understand.
