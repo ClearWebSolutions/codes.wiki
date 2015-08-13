@@ -12,7 +12,7 @@ If you've gone through the installation instructions that could be seen on the [
 * [Adding modules] (https://github.com/ClearWebSolutions/codes/wiki/Adding-modules)
 
 You know how to use the system now.
-Below is the detailed overview of the 6 modules that come with it on the example of creating some custom online store.
+Below is the detailed overview of the 6 modules that come with it and the example of creating a custom online store.
 
 * Modules list and description
 * Categories
