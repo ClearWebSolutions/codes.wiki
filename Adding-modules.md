@@ -13,7 +13,9 @@ Few questions it asks is how to call the menu item in website's CMS, so I enter 
 Next is the folder to upload the images to, I choose assets/imgs/home
 
 Last question is how many copies of same image to create. Basically you upload HD pictures and it will resize and crop by creating the appropriate copies of the original with the specified suffixes.
-By default your image is stored with _original prefix and one more gets created with _admin prefix resized to become a thumbnail in the CMS system.
+By default your image is stored with _original prefix, _full gets created for 1200x800 copy by default, and one more gets created with _admin prefix resized to become a thumbnail in the CMS system.
+
+So I choose to create one more cause I want to create a wide copies of each image with _wide suffix added to it.
 
 ![alt tag](http://www.codescms.com/imgs/add_gallery.png)
 
@@ -21,7 +23,7 @@ After that just click 'Add Module' and you'll see the gallery module was added t
 
 ![alt tag](http://www.codescms.com/imgs/module_added.png)
 
-You can even select it back and edit it.
+You can even select it and edit it.
 
 So as we added the module lets see what it did and how it works.
 
