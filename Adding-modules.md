@@ -34,7 +34,7 @@ p: qwerty
 
 You can see that the 'Home gallery' menu was added. Inside you have a way to add images, order them by drag and drop, add alt text to each image, delete them. Pretty much that's all you need to manage a gallery.
 
-![alt tag] (http://www.codescms.com/imgs/cms_gallery.png)
+![alt tag] (http://www.codescms.com/imgs/gallery_cms.png)
 
 Now lets go to the actual index.php page and see how the gallery was added there.
 
