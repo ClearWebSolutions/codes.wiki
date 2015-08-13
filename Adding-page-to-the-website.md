@@ -27,7 +27,6 @@ $smarty->display("index.tpl");
 including the header, passing the page name to smarty and rendering the index.tpl template.
 Very simple, but that's what we want :)
 
-Lets [add some module](https://github.com/ClearWebSolutions/codes/wiki/Adding-modules) to this page and you'll know everything to start developing with codes.
-
+Lets [add some module](https://github.com/ClearWebSolutions/codes/wiki/Adding-modules) to this page.
 
 
