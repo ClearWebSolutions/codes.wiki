@@ -24,6 +24,6 @@ So once you created a page and added a module, during the module adding process 
 A bubble concept is just a template included on the page during adding the module. It doesn't interfere with your
 design and you don't need to adjust any of your HTML/CSS code to fit in. It's the other way around, you just copy the data and fit it in your template, then delete the include line from template.
 
-All of this is explained in more detail in [this wiki](https://github.com/ClearWebSolutions/codes/wiki), but this should give you the idea behind the system concepts.
+Main thing here is that the left part knows about the right one, but the right one doesn't need the left one to function. Left part (Master Area) is a tool to develop right part (the website and CMS) in a very short time using technics like scaffolding, dynamic code injection and dynamic code generation.
 
-Probably I'll add a video later to make it even easier to understand.
+How to use the system and detailed modules description is explained in detail in [this wiki](https://github.com/ClearWebSolutions/codes/wiki)
