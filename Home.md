@@ -14,12 +14,12 @@ If you've gone through the installation instructions that could be seen on the [
 You know how to use the system now.
 Below is the detailed overview of the 6 modules that come with it and the example of creating a custom online store.
 
-* Modules list and description
-* Categories
-* Complex Object
+* [Modules overview](https://github.com/ClearWebSolutions/codes/wiki/Modules-Overview)
 * Content
 * Gallery
-* Multi-Language
+* Categories
+* Complex Object
 * Store
+* Multi-Language
 
 
