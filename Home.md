@@ -15,8 +15,8 @@ You know how to use the system now.
 Below is the detailed overview of the 6 modules that come with it and the example of creating a custom online store.
 
 * [Modules overview](https://github.com/ClearWebSolutions/codes/wiki/Modules-Overview)
-* Content
-* Gallery
+* [Content] (https://github.com/ClearWebSolutions/codes/wiki/Content-module)
+* [Gallery] (https://github.com/ClearWebSolutions/codes/wiki/Gallery-module)
 * Categories
 * Complex Object
 * Store
