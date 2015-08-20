@@ -1,20 +1,62 @@
 Some pages might just need some content here or there, whether it's an HTML or plain text.
 To manage the content on such pages use Content module.
 
-Below is an example of the simple page layout like this:
-![alt tag]()
+Lets assume you have a simple page layout like this:
+
+![alt tag](http://www.codescms.com/imgs/content_layout.png)
+
 You can identify two content areas the main one and the side content.
 Go to Master Area for testwebsite.com and click on the index.php page we have created in the initial tutorial.
-So click on the + sign next to Modules and select Content
-![alt tag]()
-First is the way the menu in the website CMS would be called. 
+Click on the plus sign next to Modules and select Content from the dropdown
 
-Second is basically telling if you want to make this page as a parent of some page we don't it's just a home page. 
+![alt tag](http://www.codescms.com/imgs/content_module.png)
 
-Third question is this page a template it can be a template only if it has a parent and what it does it allows you to create unlimited amount of pages under the parent using this one as a template. 
+Page title is used to name the menu item in the website CMS. 
 
-Fourth question is how many editing zones this page has we have two the Main text and the Side text. 
+Parent is identifying if you want to make this page as a parent of some page, we'll omit it for this tutorial.
+
+This page is template? The page can only be a template if it has a parent. It means if it does it allows you to create unlimited amount of pages under the parent in the website CMS, giving this power to the website owner.
+
+Amount of editing zones this page has. We have two, the Main text and the Side text. Once you change their titles would be asked.
 
 Lastly there is an option to add a gallery right along with Content module, it is handy if say on the first page you have a rotating banner and couple areas of text. So you don't have to add gallery module separately and you can just use it here.
 
-//add code changes to tpl and header and page and admin screenshots...
+If you filled the form and clicked Add Module you should be able to see Content module bubble added to the page of the website you were applying the module to.
+
+![alt tag](http://www.codescms.com/imgs/content_bubble.png)
+
+in your testwebsite.com/templates/header.tpl is where this bubble was added
+```
+<div class="codes">
+   {if $page=='index'}{include file='codes/content.tpl'}{/if}
+</div>
+```
+inside the bubble `content.tpl` you can see how to access all the desired properties like titles of the areas, their content and gallery images if you've chosen to have a gallery.
+
+On the page itself (`index.php` in our case) you'll see below code was added initializing the Content module via Page class and passing it to smarty.
+```
+...
+$p = new Page(1);
+$smarty->assign_by_ref("p", $p);
+...
+```
+Assuming your `index.tpl` had some text just copy it to the CMS of testwebsite
+
+![alt tag](http://www.codescms.com/imgs/content_cms.png)
+
+![alt tag](http://www.codescms.com/imgs/content_cms1.png)
+
+If you have modified index.tpl code to something like below and assuming the divs were already there.
+```
+<div class="content main">
+	{$p->content1}
+</div>
+<div class="content side">
+	{$p->content2}
+</div>
+```
+You would see a result
+
+![alt tag](http://www.codescms.com/imgs/content_added.png)
+
+Congratulation you have a page with dynamically managed content. Of course I removed the bubble include from `header.tpl`
