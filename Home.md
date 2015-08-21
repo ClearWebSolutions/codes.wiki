@@ -22,7 +22,7 @@ Below is the detailed overview of the 6 modules that come with it and the exampl
 * [Content] (https://github.com/ClearWebSolutions/codes/wiki/Content-module)
 * [Gallery] (https://github.com/ClearWebSolutions/codes/wiki/Gallery-module)
 * [Categories] (https://github.com/ClearWebSolutions/codes/wiki/Categories-module)
-* [Complex Object] ()
-* [Store] ()
-* [Multi-Language] ()
+* [Complex Object] (https://github.com/ClearWebSolutions/codes/wiki/Complex-Object-module)
+* [Store] (https://github.com/ClearWebSolutions/codes/wiki/Store-module)
+* [Multi-Language] (https://github.com/ClearWebSolutions/codes/wiki/Multi-language-module)
 
