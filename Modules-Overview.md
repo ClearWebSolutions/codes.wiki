@@ -21,7 +21,7 @@ Lets see what does module do.
 
 2. copies or generates PHP classes based on settings
 
-3. manipulates the header.tpl template by inserting the bubble (read about bubble on [this page](https://github.com/ClearWebSolutions/codes/wiki/Adding-modules))
+3. manipulates the `templates/header.tpl` template by inserting the bubble (read about bubble on [this page](https://github.com/ClearWebSolutions/codes/wiki/Adding-modules))
 
 4. adds code to the PHP page you are applying it to
 
