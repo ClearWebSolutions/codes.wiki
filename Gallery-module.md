@@ -4,6 +4,7 @@ I have created a `gallery.php` page for this module, lets assume it has a layout
 
 ![](http://www.codescms.com/imgs/gallery_layout.png)
 
+## Adding module
 In Master Area select the added page (e.g. `gallery.php`) and click plus sign next to Modules.
 Select Gallery from the dropdown.
 
@@ -15,7 +16,7 @@ Provide the path to where the uploaded images would be stored.
 
 Pick the amount of copies you'd like to create. 
 Once you upload the images, the script would create few copies to match the sizes you want.
-Those images would be stored with the appropriate suffixes and would be accessible via gallery module API by this suffixes as well. Crop flag means resize to this size and crop the extra, no crop just resizes proportionally.
+Those images would be stored with the appropriate suffixes and would be accessible via gallery module API with these suffixes as well. Crop flag means resize to this size and crop the extra, no crop just resizes proportionally.
 E.g. if you are writing instagram you'll select a crop flag since you want images to be square and not wide or tall.
 
 Once you are done go to your page and you'll see a gallery module's bubble was added.
@@ -32,6 +33,7 @@ Added images would appear in the bubble.
 
 ![](test)
 
+## Bubble code
 Go to the bubble template code. 
 
 ```
@@ -48,18 +50,21 @@ Remember the hd suffix we created to keep the high res size of the images? Add f
 
 ![](test)
 
+## Page code
 `gallery.php` has a simple Gallery class initialization added by codes and it is passing the gallery object to smarty.
 
 ```
 gallery.php
 ```
 
+## Removing bubble
 Commenting out the `header.tpl` gallery bubble template include would remove the bubble.
 
 ```
 header.tpl code bubble comment
 ```
 
+## Adding other modules to same page
 However lets keep it and see how can we add Content module to the same page.
 You can read on the Content Module [here](test).
 But I just want to show that two different modules could be added to same page, you'll just see two bubbles.
