@@ -1,3 +1,9 @@
+## Adding module
+## CMS area
+## Bubble
+## Page code
+## Bubble code
+
 Gallery module is a module to manage a gallery of images.
 
 I have created a `gallery.php` page for this module, lets assume it has a layout that looks like the one shown below. Layout/design could be anything codes doesn't interfere with your design.
