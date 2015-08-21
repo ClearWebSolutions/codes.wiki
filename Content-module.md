@@ -62,6 +62,6 @@ If you have modified index.tpl code to something like below and assuming the div
 ```
 You would see a result
 
-![](http://www.codescms.com/imgs/content_added.png)
+![codes codesCMS content added](http://www.codescms.com/imgs/content_added.png)
 
 Congratulation you have a page with dynamically managed content. Of course I removed the bubble include from `header.tpl`
