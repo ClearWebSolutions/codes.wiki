@@ -6,8 +6,8 @@ So far codes have these modules:
 
 * Categories
 * Complex Object
-* Content
-* Gallery
+* [Content] (https://github.com/ClearWebSolutions/codes/wiki/Content-module)
+* [Gallery] (https://github.com/ClearWebSolutions/codes/wiki/Gallery-module)
 * Multi-Language
 * Store
 
