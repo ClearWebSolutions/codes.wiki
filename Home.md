@@ -21,9 +21,8 @@ Below is the detailed overview of the 6 modules that come with it and the exampl
 * [Modules overview](https://github.com/ClearWebSolutions/codes/wiki/Modules-Overview)
 * [Content] (https://github.com/ClearWebSolutions/codes/wiki/Content-module)
 * [Gallery] (https://github.com/ClearWebSolutions/codes/wiki/Gallery-module)
-* Categories
-* Complex Object
-* Store
-* Multi-Language
-
+* [Categories] (https://github.com/ClearWebSolutions/codes/wiki/Categories-module)
+* Complex Object]
+* Store]
+* Multi-Language]
 
