@@ -13,7 +13,7 @@ So far codes have these modules:
 
 Since the system is open source, you can easily create new modules yourself. 
 E.g. Forms is a good candidate for a module, lots of websites have forms and collect data.
-User management is another good example which also repeat itself.
+User management is another good example.
 
 Lets see what does module do.
 
