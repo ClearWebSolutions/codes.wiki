@@ -13,4 +13,12 @@ Example: you can call one as `product_details.tpl` for the page that lists detai
 
 Whole purpose of doing that is to make footer and header reusable and make sure that the header is holding the code that needs to be there for the proper functioning of the default codesCMS functionality.
 
+Below is an example of the index.tpl
+```
+{include header.tpl}
+
+page's main HTML here
+
+{include footer.tpl}
+```
 Once you've created a few templates, you are ready to [add pages](https://github.com/ClearWebSolutions/codes/wiki/Adding-page-to-the-website) that would be using them.
