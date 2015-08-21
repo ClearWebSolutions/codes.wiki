@@ -2,7 +2,7 @@ Module is a piece of the functionality that often repeats on different pages or 
 Module in codes applies to the page. Modules like Gallery could be applied to different pages.
 Module like Store or Multi-language applies only once.
 
-So far I've made this modules:
+So far codes have these modules:
 
 * Categories
 * Complex Object
