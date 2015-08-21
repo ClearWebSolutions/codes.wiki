@@ -27,7 +27,7 @@ If you filled the form and clicked Add Module you should be able to see Content 
 ![](http://www.codescms.com/imgs/content_bubble.png)
 
 ## Bubble code
-in your testwebsite.com/templates/header.tpl is where this bubble was added
+`testwebsite.com/templates/header.tpl` is where the bubble was added
 ```
 <div class="codes">
    {if $page=='index'}{include file='codes/content.tpl'}{/if}
@@ -39,7 +39,7 @@ below is the way you insert the content of the first content area to the templat
 {$p->content1}
 ```
 ## Page code
-On the page itself (`index.php` in our case) you'll see below code was added initializing the Content module via Page class and passing it to smarty.
+On the page itself (`testwebsite.com/index.php` in our case) you'll see below code was added initializing the Content module via Page class and passing it to smarty.
 ```
 $p = new Page(1);
 $smarty->assign_by_ref("p", $p);
@@ -47,9 +47,9 @@ $smarty->assign_by_ref("p", $p);
 ## CMS area
 Assuming your `index.tpl` had some text just copy it to the CMS of testwebsite
 
-![alt tag](http://www.codescms.com/imgs/content_cms.png)
+![](http://www.codescms.com/imgs/content_cms.png)
 
-![alt tag](http://www.codescms.com/imgs/content_cms1.png)
+![](http://www.codescms.com/imgs/content_cms1.png)
 
 If you have modified index.tpl code to something like below and assuming the divs were already there.
 ```
@@ -62,6 +62,6 @@ If you have modified index.tpl code to something like below and assuming the div
 ```
 You would see a result
 
-![alt tag](http://www.codescms.com/imgs/content_added.png)
+![](http://www.codescms.com/imgs/content_added.png)
 
 Congratulation you have a page with dynamically managed content. Of course I removed the bubble include from `header.tpl`
