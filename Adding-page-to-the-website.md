@@ -2,11 +2,11 @@ Adding pages is simple.
 
 Goto Master Area associated with your website:
 
-![alt tag](http://codescms.com/imgs/new_website2.png)
+![codes codesCMS MasterArea website view](http://codescms.com/imgs/new_website2.png)
 
 In the right column with 'Pages' title click the '+' icon, you'll see a popup
 
-![alt tag](http://codescms.com/imgs/add_page.png)
+![codes codesCMS Master Area add page dialog](http://codescms.com/imgs/add_page.png)
 
 Fill out the page name and assign the template to it. Only restriction is you can not use the `header.php` for your name. Your templates created in the previous step should be available there, only `header.tpl` and `footer.tpl` ones are ignored.
 
