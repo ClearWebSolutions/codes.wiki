@@ -1,27 +1,27 @@
-In your Master Area select the page you want to add the module to (index.php in the example below)
+In your Master Area select the page you want to add the module to we would be adding to `index.php` in the example below.
 
 In the 'Modules' column click the '+' sign, you'll see a dropdown with a list of available modules.
 
-![alt tag] (http://www.codescms.com/imgs/add_module.png)
+![codes codesCMS Master Area add module dialog] (http://www.codescms.com/imgs/add_module.png)
 
-All modules description and overview is available [here]() TODO: Add link...
+All modules description and overview is available [here](https://github.com/ClearWebSolutions/codes/wiki/Modules-Overview)
 
-Lets add some simple module like a Gallery, to manage a gallery of images on this page.
+Lets add some simple module like Gallery, to manage a gallery of images on this page.
 
-Few questions it asks is how to call the menu item in website's CMS, so I enter 'Home gallery'
+Few questions it asks is how to call the menu item in website's CMS, so we'll enter `Home gallery`
 
-Next is the folder to upload the images to, I choose assets/imgs/home
+Next is the folder to upload the images to, I choose `assets/imgs/home`
 
 Last question is how many copies of same image to create. Basically you upload HD pictures and it will resize and crop by creating the appropriate copies of the original with the specified suffixes.
 By default your image is stored with _original prefix, _full gets created for 1200x800 copy by default, and one more gets created with _admin prefix resized to become a thumbnail in the CMS system.
 
 So I choose to create one more cause I want to create a wide copies of each image with _wide suffix added to it.
 
-![alt tag](http://www.codescms.com/imgs/add_gallery.png)
+![codes codesCMS Master Area add Gallery module dialog](http://www.codescms.com/imgs/add_gallery.png)
 
 After that just click 'Add Module' and you'll see the gallery module was added to that page.
 
-![alt tag](http://www.codescms.com/imgs/module_added.png)
+![](http://www.codescms.com/imgs/module_added.png)
 
 You can even select it and edit it.
 
@@ -82,5 +82,4 @@ This is it, you are done.
 Main purpose of this system was to tremendously speed up the common tasks you are dealing while developing websites with managed content. Spend more time developing things that are unique and don't waste any more time developing things that are obvious. 
 
 Use codes, hope you enjoy it!
-
 
