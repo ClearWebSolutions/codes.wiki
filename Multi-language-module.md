@@ -1,5 +1,5 @@
 ## Adding module
-## Bubble
 ## CMS area
+## Bubble
 ## Page code
 ## Bubble code
