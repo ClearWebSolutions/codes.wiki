@@ -1,3 +1,9 @@
+## Adding module
+## CMS area
+## Bubble
+## Page code
+## Bubble code
+
 Some pages need some content here or there, whether it's an HTML or plain text.
 To manage such content we use Content module.
 
