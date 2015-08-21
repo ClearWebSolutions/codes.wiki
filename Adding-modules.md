@@ -21,12 +21,13 @@ So I choose to create one more cause I want to create a wide copies of each imag
 
 After that just click 'Add Module' and you'll see the gallery module was added to that page.
 
-![](http://www.codescms.com/imgs/module_added.png)
+![codes Module added](http://www.codescms.com/imgs/module_added.png)
 
 You can even select it and edit it.
 
 So as we added the module lets see what it did and how it works.
 
+### CMS part
 First of all lets go to our website's CMS and see what's going on there:
 `http://localhost/testwebsite.com/admin`
 ```
@@ -36,33 +37,36 @@ p: qwerty
 
 You can see that the 'Home gallery' menu was added. Inside you have a way to add images, order them by drag and drop, add alt text to each image, delete them. Pretty much that's all you need to manage a gallery.
 
-![alt tag] (http://www.codescms.com/imgs/gallery_cms.png)
+![code gallery module CMS] (http://www.codescms.com/imgs/gallery_cms.png)
 
-Now lets go to the actual index.php page and see how the gallery was added there.
+### Page
+Now lets go to the actual `index.php` page and see how the gallery was added there.
 
-![alt tag] (http://www.codescms.com/imgs/bubble_gallery.png)
+![codes gallery bubble] (http://www.codescms.com/imgs/bubble_gallery.png)
 
 You can see that it didn't interfere with your page's design and it just added a semi-transparent bubble with the images we just uploaded. The bubble is an important concept that allows to inject CMS parts to the template code and not interfere with your design.
 
-To put those images to your page just open the templates/codes/home_gallery.tpl and copy paste the part related to displaying images right into your template.
+### Bubble code 
+To put those images to your page just open the `testwebsite.com/templates/codes/home_gallery.tpl` and copy paste the part related to displaying images right into your template.
 Below is the code responsible for listing your gallery images. You can see that even the variable name is same as the gallery name you entered in the Master Area.
 ```
 {section name=i loop=$home_gallery->imgs|@count}
    <a href="{$home_gallery->imgs[i].url.full}" rel="gallery" class="fancybox" title="{$home_gallery->imgs[i].title}"><img src="{$home_gallery->imgs[i].url.admin}" border="0"/></a>
 {/section}
 ```
-You can see that the image urls are available through the $home_gallery object with prefixes:
-'$home_gallery->imgs[i].url.full' of course if you'll use '$home_gallery->imgs[i].url.wide' you'll see the wide version we created in Master Area.
+You can see that the image urls are available through the `$home_gallery` object with prefixes:
+`$home_gallery->imgs[i].url.full` of course if you'll use `$home_gallery->imgs[i].url.wide` you'll see the wide version we created in Master Area.
 
-Once you have put the code into your own template you can remove the gallery bubble by commenting it out in header.tpl :
+Once you have put the code into your own template you can remove the gallery bubble by commenting it out in `header.tpl`:
 
 ```
 <div class="codes">
-	{if $page=='index'}{include file='codes/home_gallery.tpl'}{/if}
+	<!--{if $page=='index'}{include file='codes/home_gallery.tpl'}{/if}-->
 </div>
 ```
 
-If you'll open your index.php where we were adding this module you'll see 2 lines of code were added to create the $home_gallery object and pass it to the smarty template.
+### Page code
+If you open your `index.php` where we were adding this module you'll see 2 lines of code were added to create the `$home_gallery` object and pass it to the smarty template.
 
 ```
 <?php
@@ -79,7 +83,6 @@ $smarty->display("index.tpl");
 
 This is it, you are done. 
 
-Main purpose of this system was to tremendously speed up the common tasks you are dealing while developing websites with managed content. Spend more time developing things that are unique and don't waste any more time developing things that are obvious. 
+Main purpose of this system was to tremendously speed up the common tasks you are dealing while developing websites with managed content. Spend more time developing things that are unique and don't waste any more time developing things that are repeating. 
 
 Use codes, hope you enjoy it!
-
