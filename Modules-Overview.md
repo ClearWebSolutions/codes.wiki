@@ -1,6 +1,6 @@
 Module is a piece of the functionality that often repeats on different pages or websites.
 Module in codes applies to the page. Modules like Gallery could be applied to different pages.
-Module like Store or Multi-language applied only once.
+Module like Store or Multi-language applies only once.
 
 So far I've made this modules:
 
