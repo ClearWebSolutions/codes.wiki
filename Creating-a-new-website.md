@@ -1,25 +1,25 @@
 Once you've installed the codes system you want to start using it.
 First step is creating a new website.
 
-Launch your webserver and reach out to _http://localhost/codes/_ assuming your codes folder is under your server htdocs or public_html folder.
+Launch your webserver and reach out to `http://localhost/codes/` assuming you run your LAMP server on localhost.
 If you have completed the [installation instructions](https://github.com/ClearWebSolutions/codes) properly you should see the main screen:
 
-![alt tag] (http://codescms.com/imgs/1.png)
+![codes codesCMS MasterArea] (http://codescms.com/imgs/1.png)
 
-In top right corner click 'new website' link and fill in the website name (e.g. testwebsite.com) and database name
-(e.g. testwebsite), you can keep the DB_PREFIX empty if you don't have a database already.
+In top right corner click 'new website' link and fill in the website name (e.g. `testwebsite.com`) and database name
+(e.g. `testwebsite`), lets keep the DB_PREFIX empty.
 
-![alt tag] (http://codescms.com/imgs/new_website.png)
+![codes codesCMS new website dialog] (http://codescms.com/imgs/new_website.png)
 
 You should see this once you are done:
 
-![alt tag] (http://codescms.com/imgs/new_website2.png)
+![codes codesCMS website view] (http://codescms.com/imgs/new_website2.png)
 
 What it does is:
 
 1. creates a new folder in your webserver with the name you entered as a website name
 
-2. it will create a new database with the database name you have provided with about 5 tables that are essential for the codesCMS system
+2. creates a new database with the database name you have provided with about 5 tables that are essential for the codesCMS system
 
 3. it will copy the core of the system into that folder and will provide you with the following folder structure:
 
@@ -42,19 +42,19 @@ header.php
 **templates_c** should not be touched manually, this gets generated automatically by smarty from templates
 
 
-Accessing http://localhost/testwebsite.com/admin should show you the admin area access window:
+Accessing `http://localhost/testwebsite.com/admin` should show you the admin area access window:
 
-![alt tag] (http://codescms.com/imgs/admin_area.png)
+![codes codesCMS website's CMS area] (http://codescms.com/imgs/admin_area.png)
 
-To get in use:
+To log in use:
 ```
 u: admin
 p: qwerty
 ```
 
-You should see the empty admin area system with only one Settings section:
+You should see the empty admin area CMS with only one Settings section:
 
-![alt tag] (http://codescms.com/imgs/admin_area_settings.png)
+![codes codesCMS website CMS settings] (http://codescms.com/imgs/admin_area_settings.png)
 
 You have successfully created a website and you have a CMS for it, time to add pages, but before that you need to convert your existing HTML templates to smarty.
 
