@@ -1,11 +1,12 @@
-Some pages might just need some content here or there, whether it's an HTML or plain text.
-To manage the content on such pages use Content module.
+Some pages need some content here or there, whether it's an HTML or plain text.
+To manage such content we use Content module.
 
 Lets assume you have a simple page layout like this:
 
 ![alt tag](http://www.codescms.com/imgs/content_layout.png)
 
 You can identify two content areas the main one and the side content.
+## Adding module
 Go to Master Area for testwebsite.com and click on the index.php page we have created in the initial tutorial.
 Click on the plus sign next to Modules and select Content from the dropdown
 
