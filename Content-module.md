@@ -7,7 +7,7 @@ Lets assume you have a simple page layout like this:
 
 You can identify two content areas the main one and the side content.
 ## Adding module
-Go to Master Area for testwebsite.com and click on the index.php page we have created in the initial tutorial.
+Go to Master Area for `testwebsite.com` and click on the `index.php` page we have created in the [initial tutorial]().
 Click on the plus sign next to Modules and select Content from the dropdown
 
 ![alt tag](http://www.codescms.com/imgs/content_module.png)
