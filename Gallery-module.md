@@ -3,7 +3,7 @@ Gallery module is a module to manage a gallery of images.
 I have created a gallery.php page for this module, lets assume it has a layout that looks like this.
 Layout/design could be anything codes doesn't interfere with your design.
 
-![alt tag]()
+![](test)
 
 In Master Area select the added page (e.g. `gallery.php`) and click plus sign next to Modules.
 Select Gallery from the dropdown.
