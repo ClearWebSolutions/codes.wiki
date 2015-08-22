@@ -1,6 +1,3 @@
-## Page code
-## Bubble code
-
 Gallery module is a module to manage a gallery of images.
 
 I have created a `gallery.php` page for this module, lets assume it has a layout that looks like the one shown below. Layout/design could be anything codes doesn't interfere with your design.
@@ -50,27 +47,45 @@ Go to the bubble template code.
 Copy it to `gallery.tpl` page's template:
 
 ```
+//your HTML layout here
 {section name=i loop=$gallery->imgs|@count}
- <a href="{$gallery->imgs[i].url.**hd**}" rel="gallery" class="fancybox" title="{$gallery->imgs[i].title}"><img src="{$gallery->imgs[i].url.thumb}" border="0"/></a>
+ <a href="{$gallery->imgs[i].url.hd}" rel="gallery" class="fancybox" title="{$gallery->imgs[i].title}"><img src="{$gallery->imgs[i].url.thumb}" border="0"/></a>
 {/section}
+//continue your HTML layout here
 ```
+Gallery is integrated to your page's layout
 
-Remember the hd suffix we created to keep the high res size of the images? Add fancybox class to `a` tag wrapping images and set `href` parameter to the hd suffixed image. Since we include jquery fancybox as part of codes you'll be able to click the image and see an hd version in lightbox.
+![](http://www.codescms.com/imgs/gallery_integrated.png)
 
-![](test)
+Remember the hd suffix we created to keep the high res size of the images, use it instead of default full.
+Use thumb that we also created instead of admin suffix.
+'A' tag has fancybox class, since we include jquery fancybox as part of codes you'll be able to click the image and see an hd version in lightbox.
+
+![](http://www.codescms.com/imgs/gallery_lightbox.png)
 
 ## Page code
 `gallery.php` has a simple Gallery class initialization added by codes and it is passing the gallery object to smarty.
 
 ```
-gallery.php
+<?php
+include("header.php");
+
+$smarty->assign("page","gallery");
+
+$gallery = new Gallery(2);
+$smarty->assign_by_ref("gallery", $gallery);
+
+$smarty->display("gallery.tpl");
+?>
 ```
 
 ## Removing bubble
 Commenting out the `header.tpl` gallery bubble template include would remove the bubble.
 
 ```
-header.tpl code bubble comment
+<div class="codes">
+	<!--{if $page=='gallery'}{include file='codes/gallery.tpl'}{/if}-->
+</div>
 ```
 
 ## Adding other modules to same page
