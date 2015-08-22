@@ -3,7 +3,7 @@ Categories module allows to easily create the manageable categories tree structu
 ## Adding module
 Go to Master Area and click on the page you want to add this module to. We picked `index.php`.
 
-![](http://www.codescms.com/imgs/categories_module.png)
+![](http://www.codescms.com/imgs/categories_master.png)
 
 ## Bubble
 If you go to your `testwebiste.com/index.php` you will see no bubble was added. The reason for that is that this module can only work in conjunction with Complex Object module. 
