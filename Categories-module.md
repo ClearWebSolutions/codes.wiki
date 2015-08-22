@@ -14,6 +14,7 @@ So Categories would be available in the Complex Object's bubble.
 For same reason as the bubble no page code modifications are done.
 
 ## CMS area
-In the CMS area you'll see a new menu items called Categories(since we called them so in Master Area). Where you are able to manage the categories, create new ones, create child categories, rearrange them by drag and drop etc.
+In the CMS area you'll see a new menu item called Categories, where you are able to manage them.
+Create new ones, create child categories, rearrange them by drag and drop etc.
 
 ![](http://www.codescms.com/imgs/categories_cms.png)
