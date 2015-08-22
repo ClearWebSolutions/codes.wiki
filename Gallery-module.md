@@ -8,7 +8,7 @@ Gallery module is a module to manage a gallery of images.
 
 I have created a `gallery.php` page for this module, lets assume it has a layout that looks like the one shown below. Layout/design could be anything codes doesn't interfere with your design.
 
-![](test)
+![](http://www.codescms.com/imgs/gallery_layout.png)
 
 ## Adding module
 In Master Area select the added page (e.g. `gallery.php`) and click plus sign next to Modules.
