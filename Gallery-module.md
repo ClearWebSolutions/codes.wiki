@@ -89,12 +89,8 @@ Commenting out the `header.tpl` gallery bubble template include would remove the
 ```
 
 ## Adding other modules to same page
-However lets keep it and see how can we add Content module to the same page.
-You can read on the Content Module [here](test).
-But I just want to show that two different modules could be added to same page, you'll just see two bubbles.
-Also of course you better pick the Gallery as part of Content module if those two are related.
-And you can do what we just did if you want to keep them logically separate, e.g. you want to use this content on multiple pages or have this gallery on multiple pages. To do that you'll just have to manually init the Gallery with the right gallery id in the page's php file and put the gallery code to page's tpl.
+Two different modules could be added to same page, you'll just see two bubbles.
+E.g. managing content below the gallery could be implemented via Content module.
+Of course you better use just Content module and add gallery as part of it, this will keep the CMS area menu cleaner.
 
-![]()
-
-This shows how flexible you can be and how little time you need to have tons of managed image galleries at your service.
+This explains how flexible you can be and how little time you need to have tons of managed image galleries at your service.
