@@ -1,6 +1,3 @@
-## Adding module
-## CMS area
-## Bubble
 ## Page code
 ## Bubble code
 
@@ -14,7 +11,7 @@ I have created a `gallery.php` page for this module, lets assume it has a layout
 In Master Area select the added page (e.g. `gallery.php`) and click plus sign next to Modules.
 Select Gallery from the dropdown.
 
-![](http://www.codescms.com/imgs/gallery_module.png)
+![](http://www.codescms.com/imgs/gallery_master.png)
 
 Name the gallery for website CMS's menu item that would be added.
 
@@ -25,31 +22,37 @@ Once you upload the images, the script would create few copies to match the size
 Those images would be stored with the appropriate suffixes and would be accessible via gallery module API with these suffixes as well. Crop flag means resize to this size and crop the extra, no crop just resizes proportionally.
 E.g. if you are writing instagram you'll select a crop flag since you want images to be square and not wide or tall.
 
+## Bubble
 Once you are done go to your page and you'll see a gallery module's bubble was added.
 
-![](test)
+![](http://www.codescms.com/imgs/gallery_bubble.png)
 
+## CMS area
 Go to `http://localhost/testwebsite.com/admin` and see how the new Gallery item appeared in the menu.
 Going there you'll see a plus sign to upload images and cross to delete selected.
 You can also rearrange them by drag and drop.
 
-![](test)
+![](http://www.codescms.com/imgs/gallery_cms1.png)
 
-Added images would appear in the bubble.
+Uploaded images would appear in the bubble.
 
-![](test)
+![](http://www.codescms.com/imgs/gallery_bubble1.png)
 
 ## Bubble code
 Go to the bubble template code. 
 
 ```
-bubble template code
+{section name=i loop=$gallery->imgs|@count}
+ <a href="{$gallery->imgs[i].url.full}" rel="gallery" class="fancybox" title="{$gallery->imgs[i].title}"><img src="{$gallery->imgs[i].url.admin}" border="0"/></a>
+{/section}
 ```
 
-Copy it to page's template:
+Copy it to `gallery.tpl` page's template:
 
 ```
-page's template here
+{section name=i loop=$gallery->imgs|@count}
+ <a href="{$gallery->imgs[i].url.**hd**}" rel="gallery" class="fancybox" title="{$gallery->imgs[i].title}"><img src="{$gallery->imgs[i].url.thumb}" border="0"/></a>
+{/section}
 ```
 
 Remember the hd suffix we created to keep the high res size of the images? Add fancybox class to `a` tag wrapping images and set `href` parameter to the hd suffixed image. Since we include jquery fancybox as part of codes you'll be able to click the image and see an hd version in lightbox.
