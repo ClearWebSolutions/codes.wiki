@@ -1,10 +1,4 @@
-## Adding module
-## CMS area
-## Bubble
-## Page code
-## Bubble code
-
-Some pages need some content here or there, whether it's an HTML or plain text.
+Pages need some content here or there, whether it's an HTML or plain text.
 To manage such content we use Content module.
 
 Lets assume you have a simple page layout like this:
@@ -28,6 +22,7 @@ Amount of editing zones this page has. We have two, the Main text and the Side t
 
 Lastly there is an option to add a gallery right along with Content module, it is handy if, say, you have a rotating banner and couple areas of text. So you don't have to add gallery module separately. Again for simplicity we will omit this option.
 
+## Bubble
 If you filled the form and clicked Add Module you should be able to see Content module bubble added to the page of the website you were applying the module to.
 
 ![](http://www.codescms.com/imgs/content_bubble.png)
