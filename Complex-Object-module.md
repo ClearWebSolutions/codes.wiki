@@ -61,7 +61,7 @@ Moving them to our bikes.tpl makes our page work.
 Now lets move the bubble to the bike.php and it's according bike.tpl for detailed view.
 ```
 bike details code here
-``
+```
 We have already took care of the bike.php PHP code and since now the bike details template code is in place.
 The details page starts to work as well:
 ![]()
