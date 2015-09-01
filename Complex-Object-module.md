@@ -52,16 +52,24 @@ Then goes 4 flags
 
 **Multi-language** it simplifies properties access if you don't need multi-language. E.g. you want to keep brand name in english across multiple languages. Multi-language doesn't come standard, there is a [separate module](https://github.com/ClearWebSolutions/codes/wiki/Multi-language-module) for that. However the system is designed to support that module whether you use it or not.
 
+In the example above you can see that we selected the radio and system lets you fill out the options for radioboxes including value and label fields. This would only be present for input types like radio and select. Others won't have those options.
 
-Type the property name, it would automatically adjust it to name the database column, it will also create same property in the Bike class.
-Pick the property type, also you can pick a custom input type. Input type is used for the CMS.
-Few flags searchable, display on admin etc.
-We want to track our bikes Brands, Models, Suspension and Frame material.
-We also want to categorize each bike to some proper category of riding style: Downhill, Freeride etc.
-For categories we would add a categories and just pick the one we have [created before](https://github.com/ClearWebSolutions/codes/wiki/Categories-module).
-Lastly we want each Bike object to have a gallery of images associated with it, so we fill out the Gallery section in a same way we did it in the [Gallery module](https://github.com/ClearWebSolutions/codes/wiki/Gallery-module)
-After clicking Add the module gets added.
+**Add One More Field** button allows you to add another property of the object. You can add as many as you want.
+
+There are 2 more sections:
+
+**Gallery** where you can add a gallery associated with this object.
+
+**Categories** you can assign one or more category types to this object. We created the Categories in [this tutorial](https://github.com/ClearWebSolutions/codes/wiki/Categories-module), as soon as you added categories module they become available under this section.
+
+_**Don't forget to select Yes to include those sections otherwise they would be ignored.**_
+
+After filling out everything for the Bikes object I got the following form:
+
 ![](http://codescms.com/imgs/co_master_area.png)
+
+After clicking Add the module gets added.
+
 ## CMS area
 In the CMS we see the new section Bikes.
 ![]()
