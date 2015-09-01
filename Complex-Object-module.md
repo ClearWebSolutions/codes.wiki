@@ -4,18 +4,55 @@ The main page would have the following layout:
 And the detailed bike page would be like this:
 ![](http://www.codescms.com/imgs/co_layout2.png)
 
-Looking at those 2 pages I want to have a Bike class and I want to be able to add bikes using this class and get them from the database using it. I would also want a way to access all of it's properties as simple properties of the instance.
-Of course making the database table bikes, writing a class, writing the CMS to manage these bike objects, adding gallery, categories and properties is a lot of work.
+Looking at those 2 pages as a developer I want to have a Bike class and I want to be able to add bikes using this class and get them from the database using it. I would also want a way to access all of it's properties as simple properties of the instance.
+
+Making the database table bikes, writing a class, writing the CMS to manage these bike objects, adding gallery, categories and properties is a lot of work.
 Well, not anymore.
 ## Adding module
 We have a module called Complex Object which is designed to do exactly that.
-In the Master Area for testwebsite.com lets add 2 pages, one would be called bikes.php other would be called
+In the Master Area for testwebsite.com lets add 2 pages, one would be called bikes.php other one would be called
 bike.php. Those pages would be connected to the appropriate views shown above.
 For the bikes.php page click plus sign next to the Modules and pick Complex Object.
-![]()
-Complex Object is actually just an Object, but I wanted to emphasize the complexity of this module in the name.
-Classname 
-Adding properties to your object is simple.
+
+![](http://codescms.com/imgs/co_ma_empty.png)
+
+Complex Object is actually just an Object, but I didn't want to make module name confusing with the programming term.
+
+Title would be used as a class name and the title of the admin menu.
+
+Database table is obvious.
+
+Now lets start adding properties for our Bike object.
+
+I have identified the following I'd like to manage: brand, model, frame material, suspension, description, category and gallery of images.
+
+Each property is added via one line form
+
+![](http://codescms.com/imgs/co_property.png)
+
+**Field title** is the title of the property that would be used in CMS. Once you enter it the normalized version auto-fills the DB field name, it is also the same name that your Bike object would have accessible via $b->property_name
+
+**Input type** is the form input type that would be used in the CMS to manage this property. Possible values are text, date(would autoimplement datepicker), radio for radiobox, select for selectbox, textarea and the HTML editor(we use CKEditor).
+
+**DB field name** is the name of the according database field that would hold the value of this property.
+
+**DB type** is standard MySQL database types, however we give you control to optimize it if you need to.
+
+**DB length** is database field length.
+
+**DB default** is database field default value.
+
+Then goes 4 flags
+
+**Required** identifies whether CMS would allow you to add an object without this property filled out.
+
+**Searchable** shows if this property should be searchable. CMS list of objects have a search functionality by default.
+
+**Admin display** this flag makes the property appear as a column in the list of all objects of this type as you search for the one you need. So essential properties like brand and model in our case would be marked for that. While description is not needed to be in a list view.
+
+**Multi-language** it simplifies properties access if you don't need multi-language. E.g. you want to keep brand name in english across multiple languages. Multi-language doesn't come standard, there is a [separate module](https://github.com/ClearWebSolutions/codes/wiki/Multi-language-module) for that. However the system is designed to support that module whether you use it or not.
+
+
 Type the property name, it would automatically adjust it to name the database column, it will also create same property in the Bike class.
 Pick the property type, also you can pick a custom input type. Input type is used for the CMS.
 Few flags searchable, display on admin etc.
@@ -24,6 +61,7 @@ We also want to categorize each bike to some proper category of riding style: Do
 For categories we would add a categories and just pick the one we have [created before](https://github.com/ClearWebSolutions/codes/wiki/Categories-module).
 Lastly we want each Bike object to have a gallery of images associated with it, so we fill out the Gallery section in a same way we did it in the [Gallery module](https://github.com/ClearWebSolutions/codes/wiki/Gallery-module)
 After clicking Add the module gets added.
+![](http://codescms.com/imgs/co_master_area.png)
 ## CMS area
 In the CMS we see the new section Bikes.
 ![]()
