@@ -78,23 +78,26 @@ In the CMS we see the new section Bikes.
 
 ![](http://codescms.com/imgs/co_cms_add.png)
 
-It does have all the items we've described above the gallery, properties and categories. Input fields are structured in a way we defined them and we can easily add a few bikes.
+It has all the properties we've described above.
+Input fields are structured in a way we defined them and we can easily add a few bikes.
 
 ![](http://codescms.com/imgs/co_cms_add1.png)
 
-The multiple galleries were selected, this allows to create independent galleries for each bike object. E.g. we can list the full bikes gallery and the technologies that make it unique separately.
+The multiple galleries were selected, this allows to create independent galleries for each bike object. E.g. we can list the full bikes gallery and the features gallery and make them separate.
 
 ![](http://codescms.com/imgs/co_cms_list1.png)
 
-Once you added them you can arrange those bikes order and do the search based on the data you entered in the module setup. If you need some extra functionality you can always modify the admin area scripts and views manually as you own the code.
+Once you added them you can arrange those bikes order and do the search based on the data you entered in the module setup.
+
 ## Bubble
-Going to `http://localhost/testwebsite.com/bikes.php` shows the bubble with bikes in it as well as categories, which were not seen before during the categories module adding. Clicking a categorie sorts the results of this page by category.
+Going to `http://localhost/testwebsite.com/bikes.php` shows the bubble with bikes in it as well as categories, which were not seen before, during the categories module adding. Clicking a category sorts the results of this page by category.
 
 ![](http://codescms.com/imgs/co_bubble_list.png)
 
-Clicking on a particular bike goes to the `http://localhost/testwebsite.com/bikes.php?id=XX` and displays the details about the particular bike.
+Clicking on a particular bike goes to the `http://localhost/testwebsite.com/bikes.php?bikes_id=XX` and displays the details about the particular bike.
 
 ![](http://codescms.com/imgs/co_bubble_details.png)
+
 ## Page code
 `testwebsite.com/bikes.php` page code is quite simple.
 ```
@@ -118,11 +121,11 @@ $smarty->assign_by_ref("categories", $categories->getAll());
 $smarty->display("bikes.tpl");
 ?>
 ```
-If bike id is passed we would instantiate a new $bikes instance.
+If bike_id is passed we would instantiate a new $bikes instance.
 Else we'll just display all the bikes. Pagination is already built in.
 What you can already see is that the categories selection is hidden from the view, because once you click a category it gets passed in the $_REQUEST and $bikes->getAll(); knows how to handle it.
 
-However I want bikes.php to go to bike.php?id=XX for particular bike details. 
+However I want bikes.php to go to bike.php?bike_id=XX for particular bike details. 
 Lets move that code from bikes.php to bike.php
 ```
 <?php
