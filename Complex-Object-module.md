@@ -27,7 +27,7 @@ _**Database table**_ is obvious.
 
 Now lets start adding properties for our Bike object.
 
-I have identified the following I'd like to manage: brand, model, frame material, suspension, description, category and gallery of images.
+I have identified the following: brand, model, frame material, suspension, description, category and gallery of images.
 
 Each property is added via one line form
 
