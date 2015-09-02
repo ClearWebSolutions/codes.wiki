@@ -21,7 +21,7 @@ For the bikes.php page click plus sign next to the Modules and pick Complex Obje
 
 Complex Object is actually just an Object, but I didn't want to make module name confusing with the programming term.
 
-**_Title_** would be used as a class name and the title of the admin menu.
+_**Title**_ would be used as a class name and the title of the admin menu.
 
 _**Database table**_ is obvious.
 
@@ -33,37 +33,37 @@ Each property is added via one line form
 
 ![](http://codescms.com/imgs/co_property.png)
 
-**Field title** is the title of the property that would be used in CMS. Once you enter it the normalized version auto-fills the DB field name, it is also the same name that your Bike object would have accessible via $b->property_name
+_**Field title**_ is the title of the property that would be used in CMS. Once you enter it the normalized version auto-fills the DB field name, it is also the same name that your Bike object would have accessible via $b->property_name
 
-**Input type** is the form input type that would be used in the CMS to manage this property. Possible values are text, date(would autoimplement datepicker), radio for radiobox, select for selectbox, textarea and the HTML editor(we use CKEditor).
+_**Input type**_ is the form input type that would be used in the CMS to manage this property. Possible values are text, date, radio for radiobox, select for selectbox, textarea and the HTML editor (CKEditor).
 
-**DB field name** is the name of the according database field that would hold the value of this property.
+_**DB field name**_ is the name of the database field that would hold the value of this property.
 
-**DB type** is standard MySQL database types, however we give you control to optimize it if you need to.
+_**DB type**_ is standard MySQL database types, however codes gives you control to optimize it if you need to.
 
-**DB length** is database field length.
+_**DB length**_ is database field length.
 
-**DB default** is database field default value.
+_**DB default**_ is database field default value.
 
 Then goes 4 flags
 
-**Required** identifies whether CMS would allow you to add an object without this property filled out.
+* _**Required**_ identifies whether CMS would allow you to add an object without this property filled out.
 
-**Searchable** shows if this property should be searchable. CMS list of objects have a search functionality by default.
+* _**Searchable**_ shows if this property should be searchable within CMS. CMS lists objects of same type (e.g. Bikes) in a paginated table that have a search functionality.
 
-**Admin display** this flag makes the property appear as a column in the list of all objects of this type as you search for the one you need. So essential properties like brand and model in our case would be marked for that. While description is not needed to be in a list view.
+* _**Admin display**_ this flag makes the property appear as a column in the CMS's paginated table of this objects. So essential properties like brand and model in our case would be marked for that. While description is not needed to be in a table view.
 
-**Multi-language** it simplifies properties access if you don't need multi-language. E.g. you want to keep brand name in english across multiple languages. Multi-language doesn't come standard, there is a [separate module](https://github.com/ClearWebSolutions/codes/wiki/Multi-language-module) for that. However the system is designed to support that module whether you use it or not.
+* _**Multi-language**_ simplifies properties access if you don't need multi-language. E.g. you want to keep brand name in english across multiple languages. Multi-language doesn't come standard, there is a [separate module](https://github.com/ClearWebSolutions/codes/wiki/Multi-language-module) for that. However the system is designed to support that module whether you use it or not.
 
 In the example above you can see that we selected the radio and system lets you fill out the options for radioboxes including value and label fields. This would only be present for input types like radio and select. Others won't have those options.
 
-**Add One More Field** button allows you to add another property of the object. You can add as many as you want.
+_**Add One More Field**_ button allows you to add another property of the object. There is no limit to that.
 
 There are 2 more sections:
 
-**Gallery** where you can add a gallery associated with this object.
+_**Gallery**_ where you can add a gallery associated with this object. Read more about Gallery module settings [here](https://github.com/ClearWebSolutions/codes/wiki/Gallery-module), they are the same for this section. But there is also an ability to create multiple galleries per one object.
 
-**Categories** you can assign one or more category types to this object. We created the Categories in [this tutorial](https://github.com/ClearWebSolutions/codes/wiki/Categories-module), as soon as you added categories module they become available under this section.
+_**Categories**_ you can assign one or more category types to this object. We created the Categories in [this tutorial](https://github.com/ClearWebSolutions/codes/wiki/Categories-module), as soon as you added categories module they become available under this section.
 
 _**Don't forget to select Yes to include those sections otherwise they would be ignored.**_
 
