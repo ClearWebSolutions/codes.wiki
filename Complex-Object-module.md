@@ -170,8 +170,50 @@ Moving the `co_bikes.tpl` listing code to the template makes our page fully dyna
 ![](http://www.codescms.com/imgs/co_bikes_list.png)
 
 In the same manner moving the code to bike.tpl for displaying the detailed bike description.
+`testwebsite.com/templates/codes/co_bikes_details.tpl` has the code to display details of the particularly selected bike. Lets move this code to bike.tpl placing each items in the appropriate place of HTML template.
+
 ```
-bike details code here
+<div class="bike_title">
+	{$bikes->brand} {$bikes->model}
+</div>
+
+<img src="{$bikes->galleries[0]->imgs[0].url.wide}" border="0" width="1000" class="mainimg"/>
+
+<div class="thumbs">
+	<div>
+	{section name=i loop=$bikes->galleries[0]->imgs|@count}
+		<a href="{$bikes->galleries[0]->imgs[i].url.wide}" rel="gallery" class="fancybox" title="{$bikes->galleries[0]->imgs[i].title}"><img src="{$bikes->galleries[0]->imgs[i].url.thumb}" border="0" width="100"/></a>
+	{/section}
+	</div>
+	<div class="clear"></div>
+</div>
+
+<div class="description">
+	{$bikes->description}
+</div>
+
+<div class="specs">
+	<div class="spec">
+		<div class="label">Category</div>
+		<div class="value">{$bikes->categories->title}</div>
+	</div>
+	<div class="spec">
+		<div class="label">Brand</div>
+		<div class="value">{$bikes->brand}</div>
+	</div>
+	<div class="spec">
+		<div class="label">Model</div>
+		<div class="value">{$bikes->model}</div>
+	</div>
+	<div class="spec">
+		<div class="label">Frame</div>
+		<div class="value">{if $bikes->frame == 0}Carbon{else}Other{/if}</div>
+	</div>
+	<div class="spec">
+		<div class="label">Rear suspension</div>
+		<div class="value">{$bikes->rear_suspension}</div>
+	</div>
+</div>
 ```
 makes that page work.
 
