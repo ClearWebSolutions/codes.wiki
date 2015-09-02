@@ -93,26 +93,68 @@ Clicking on a particular bike goes to the `http://localhost/testwebsite.com/bike
 
 ![](http://codescms.com/imgs/co_bubble_details.png)
 ## Page code
-Looking at the page code we see how everything works and how well structured our code is. All the Bike instances have the properties we assigned to them in the Complex Object module setup.
+`testwebsite.com/bikes.php` page code is quite simple.
+```
+<?php
+include("header.php");
+
+$smarty->assign("page","bikes");
+
+if($_REQUEST['bikes_id']){
+	$bikes = new Bikes($_REQUEST['bikes_id']);
+	$smarty->assign_by_ref("bikes", $bikes);
+	$smarty->assign_by_ref("request",$_REQUEST);
+}else{
+	$bikes = new Bikes();
+	$smarty->assign_by_ref("bikes_all", $bikes->getAll($_REQUEST));
+	$smarty->assign_by_ref("bikes_pagination", $bikes->pagination);
+}
+$categories = new Category("categories");
+$smarty->assign_by_ref("categories", $categories->getAll());
+
+$smarty->display("bikes.tpl");
+?>
+```
+If bike id is passed we would instantiate a new $bikes instance.
+Else we'll just display all the bikes. Pagination is already built in.
+What you can already see is that the categories selection is hidden from the view, because once you click a category it gets passed in the $_REQUEST and $bikes->getAll(); knows how to handle it.
+
 However I want bikes.php to go to bike.php?id=XX for particular bike details. 
 Lets move that code from bikes.php to bike.php
 ```
-code here
+<?php
+include("header.php");
+
+$smarty->assign("page","bike");
+
+$bikes = new Bikes($_REQUEST['bikes_id']);
+$smarty->assign_by_ref("bikes", $bikes);
+$smarty->assign_by_ref("request",$_REQUEST);
+
+$smarty->display("bike.tpl");
+?>
 ```
+
 ## Bubble code
-As we adjusted the page code, lets copy the bubble code right to the page and remove the bubbles.
+As we adjusted the page code, lets copy the bubble code right to the page's template and remove the bubbles.
 If we go to `~/testwebsite.com/templates/header.tpl` we'll see the bike module bubble was added to the template.
 ```
-bubble code
+	{if $page=='bikes'}{include file='codes/co_bikes.tpl'}{/if}
 ```
-Going to the bubble code `~/testwebsite.com/templates/codes/bike_module.tpl` and taking out the code to display categories:
+Going to the bubble code `~/testwebsite.com/templates/codes/co_bikes.tpl` we can see the categories code include:
 ```
-categories code
+{include file='codes/categories.tpl' category_name="categories" category_title="Categories" categories=$categories}
 ```
-and bikes themselves:
+Lets move the categories to our template since we don't have subcategories we'll just move this:
 ```
-bikes code
+{section name=i loop=$categories|@count}
+    <a href="?{$category_name}={$categories[i].id}">{$categories[i].title}</a>
+{/section}
 ```
+
+
+
+
 Moving them to our bikes.tpl makes our page work.
 ![]()
 Now lets move the bubble to the bike.php and it's according bike.tpl for detailed view.
