@@ -217,6 +217,6 @@ In the same manner moving the code to bike.tpl for displaying the detailed bike 
 ```
 makes that page work:
 
-![](http://www.codescms.com/imgs/co_bike_details.png)
+![](http://www.codescms.com/imgs/co_bike_details1.png)
 
 With this part done, lets see how to convert this bikes website to a store by adding a [store module](https://github.com/ClearWebSolutions/codes/wiki/Store-module).
