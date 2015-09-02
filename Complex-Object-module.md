@@ -72,10 +72,12 @@ After clicking Add the module gets added.
 
 ## CMS area
 In the CMS we see the new section Bikes.
-![]()
+![](http://codescms.com/imgs/co_cms_add.png)
 It does have all the items we've described above the gallery, properties and categories. Input fields are structured in a way we defined them and we can easily add a few bikes.
-![]()
-As you can see one of the features is to arrange those bikes order and do the search based on the data you entered in the module setup. If you need something extra you can always modify the admin area scripts and views manually to make sure you have all the functionality you need.
+![](http://codescms.com/imgs/co_cms_add1.png)
+The multiple galleries were selected, this allows to create independent galleries for each bike object. E.g. we can list the full bikes gallery and the technologies that make it unique separately.
+![](http://codescms.com/imgs/co_cms_list.png)
+Once you added them you can arrange those bikes order and do the search based on the data you entered in the module setup. If you need some extra functionality you can always modify the admin area scripts and views manually as you own the code.
 ## Bubble
 Going to `http://localhost/testwebsite.com/bikes.php` shows the bubble with bikes in it as well as categories, which were not seen before during the categories module adding. Clicking a categorie sorts the results of this page by category. 
 ![](bikes)
