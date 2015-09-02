@@ -148,7 +148,7 @@ Going to the bubble code `~/testwebsite.com/templates/codes/co_bikes.tpl` we can
 Lets move the categories to our template since we don't have subcategories we'll just move this:
 ```
 {section name=i loop=$categories|@count}
-    <a href="?{$category_name}={$categories[i].id}">{$categories[i].title}</a>
+     <a href="?categories={$categories[i].id}">{$categories[i].title}</a>
 {/section}
 ```
 
