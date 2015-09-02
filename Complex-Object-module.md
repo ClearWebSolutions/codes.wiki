@@ -81,7 +81,7 @@ It does have all the items we've described above the gallery, properties and cat
 
 The multiple galleries were selected, this allows to create independent galleries for each bike object. E.g. we can list the full bikes gallery and the technologies that make it unique separately.
 
-![](http://codescms.com/imgs/co_cms_list.png)
+![](http://codescms.com/imgs/co_cms_list1.png)
 
 Once you added them you can arrange those bikes order and do the search based on the data you entered in the module setup. If you need some extra functionality you can always modify the admin area scripts and views manually as you own the code.
 ## Bubble
@@ -161,7 +161,7 @@ Moving the `co_bikes.tpl` listing code to the template makes our page fully dyna
 {/section}
 ```
 
-![](co_bikes_integrated)
+![](http://www.codescms.com/imgs/co_bikes_list.png)
 
 In the same manner moving the code to bike.tpl for displaying the detailed bike description.
 ```
