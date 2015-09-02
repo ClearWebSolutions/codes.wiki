@@ -151,19 +151,26 @@ Lets move the categories to our template since we don't have subcategories we'll
      <a href="?categories={$categories[i].id}">{$categories[i].title}</a>
 {/section}
 ```
+Moving the `co_bikes.tpl` listing code to the template makes our page fully dynamic.
+```
+{section name=i loop=$bikes_all}
+   <div class="bike">
+      <a href="bike.php?bikes_id={$bikes_all[i].id}"><img src="{$bikes_all[i].gallery->imgs.0.url.thumb}" border="0"/></a>
+      <div class="desc">{$bikes_all[i].brand} {$bikes_all[i].model}</div>
+</div>
+{/section}
+```
 
+![](co_bikes_integrated)
 
-
-
-Moving them to our bikes.tpl makes our page work.
-![]()
-Now lets move the bubble to the bike.php and it's according bike.tpl for detailed view.
+In the same manner moving the code to bike.tpl for displaying the detailed bike description.
 ```
 bike details code here
 ```
-We have already took care of the bike.php PHP code and since now the bike details template code is in place.
-The details page starts to work as well:
-![]()
+makes that page work.
+
+![](co_bike_details)
+
 
 I wrote codes a while ago and it still amazes me how much I could achieve in 5 minutes to create a dynamically managed website with custom objects that have a defined structure. I don't have to explain someone how to add those objects - CMS UI is so intuitive and there is nothing but the structured data there.
 Well, I have few more things to show though, lets see how to start selling those bikes by adding a [store module](https://github.com/ClearWebSolutions/codes/wiki/Store-module) we've been adding and yes it should take us few minutes as well.
