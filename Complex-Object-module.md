@@ -21,9 +21,9 @@ For the bikes.php page click plus sign next to the Modules and pick Complex Obje
 
 Complex Object is actually just an Object, but I didn't want to make module name confusing with the programming term.
 
-Title would be used as a class name and the title of the admin menu.
+**_Title_** would be used as a class name and the title of the admin menu.
 
-Database table is obvious.
+_**Database table**_ is obvious.
 
 Now lets start adding properties for our Bike object.
 
