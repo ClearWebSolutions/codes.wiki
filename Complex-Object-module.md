@@ -215,10 +215,8 @@ In the same manner moving the code to bike.tpl for displaying the detailed bike 
 	</div>
 </div>
 ```
-makes that page work.
+makes that page work:
 
-![](co_bike_details)
+![](http://www.codescms.com/imgs/co_bike_details.png)
 
-
-I wrote codes a while ago and it still amazes me how much I could achieve in 5 minutes to create a dynamically managed website with custom objects that have a defined structure. I don't have to explain someone how to add those objects - CMS UI is so intuitive and there is nothing but the structured data there.
-Well, I have few more things to show though, lets see how to start selling those bikes by adding a [store module](https://github.com/ClearWebSolutions/codes/wiki/Store-module) we've been adding and yes it should take us few minutes as well.
+With this part done, lets see how to convert this bikes website to a store by adding a [store module](https://github.com/ClearWebSolutions/codes/wiki/Store-module).
