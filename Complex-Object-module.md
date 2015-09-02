@@ -139,7 +139,7 @@ $smarty->display("bike.tpl");
 As we adjusted the page code, lets copy the bubble code right to the page's template and remove the bubbles.
 If we go to `~/testwebsite.com/templates/header.tpl` we'll see the bike module bubble was added to the template.
 ```
-	{if $page=='bikes'}{include file='codes/co_bikes.tpl'}{/if}
+{if $page=='bikes'}{include file='codes/co_bikes.tpl'}{/if}
 ```
 Going to the bubble code `~/testwebsite.com/templates/codes/co_bikes.tpl` we can see the categories code include:
 ```
