@@ -39,6 +39,13 @@ One is the shopping cart which you would can see on the left, all bubbles locate
 
 ![](http://www.codescms.com/imgs/store_bubbles.png)
 
+If you add item to the cart you can proceed with PayPal checkout or regular checkout. The regular one would
+handle the transaction via PayPal as well, but will lead you to your own checkout page.
+
+![]()
+
+Shopping cart class is using PayPal class as a payment method, you can write your own class and use whichever payment method you want.
+
 ## Page code
 
 ## Bubble code
