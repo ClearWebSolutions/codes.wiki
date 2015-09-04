@@ -68,16 +68,18 @@ inside we can find this code:
 Items in cart: <span class="sc_items_ttl">{$cart->getTotalItems()}</span><br/>
 Total price: $<span class="sc_price_ttl">{$cart->getTotal()}</span><br/><br/>
 ```
-that's all we need to move it to the page's `header.tpl` and comment out the include.
+that's all we need to move it to the page's `header.tpl` and comment out the bubble include.
 ```
 <div class="shopping_cart">
 	<span class="sc_items_ttl">{$cart->getTotalItems()}</span> - $<span class="sc_price_ttl">{$cart->getTotal()}</span> <a href="#">my cart</a>
 </div>
 ```
-the result, but of course I assume you'll have a beautiful design for it already in place in your templates.
-![]()
-Now lets modify the `bike.tpl` to include the Add to cart button and form.
-We just need to open `testwebsite.com/templates/codes/store_add2cart.tpl` and add it's content to the appropriate place in our template.
+the result could be seen below, I assume you'll have a beautiful design for it already in place in your templates. But this is just for illustration purposes.
+
+![](http://www.codescms.com/imgs/store_header.png)
+
+Now lets modify the `bike.tpl` to include the "Add to cart" button and options form with colors, quantity and size.
+We just need to open `testwebsite.com/templates/codes/store_add2cart.tpl` and add it's content to the appropriate place in our bike details page template (`bike.tpl`).
 ````
 	{assign var="id" value=$bikes->id}
 	{assign var="stock" value=$cart->loadStock($id)}
@@ -112,14 +114,18 @@ We just need to open `testwebsite.com/templates/codes/store_add2cart.tpl` and ad
 	</div>
 	<input type="hidden" id="price{$id}" value="{$stock->entries[0].price}"/>
 ```
-first line is all I changed everything else is just a copy from `store_add2cart.tpl` since our card is defined in header.php we always have it's instance in any template. And we just need to assign the $id to the bike we are displaying like shown below.
+First line is all that needs to be changed everything else is just a copy from `store_add2cart.tpl` since our cart is defined in `header.php` we always have it's instance in any template. And we just need to assign the `$id` to the bike we are displaying like shown below.
 ```
 {assign var="id" value=$bikes->id}
 ```
-![](add2cart added)
-If you will click add to cart link now the header shopping cart automatically gets updated.
 
-Next thing we need to do is to create the shopping cart page itself, I assume you have some template that shows how you want that page to look. Assuming you created the page cart.php and assigned it to render the cart.tpl template like this:
+![](http://codescms.com/imgs/store_bike_details.png)
+
+I hope your design looks better :)
+
+If you click "Add to cart" link now the header shopping cart automatically gets updated.
+
+Next thing we need to do is to create the shopping cart page itself, I assume you have some template that shows how you want that page to look. Lets create the page `cart.php` and assign it to render the `cart.tpl` template like this:
 ```
 <?php
 include("header.php");
@@ -152,22 +158,30 @@ In `cart.tpl` copy the code from `testwebsite.com/templates/codes/store_shopping
 			<a href="store.api.php?action=ExpressPayPalCheckout"><img src="https://www.paypal.com/en_US/i/btn/btn_xpressCheckout.gif"/></a><br/>
 		</div>
 ```
-Finally add the link to `cart.php` in your header where you already added my cart text.
+Finally add the link to `cart.php` in your header where you already added "my cart" link text.
 This becomes your cart details page where person can see what he ordered and proceed to checkout.
 
-![](cart details)
+![](http://www.codescms.com/imgs/store_sc.png)
 
-Last step would be to update the checkout template which we assigned during Store module adding.
+Clicking the PayPal button will redirect to PayPal where the user can finish his transaction.
+However if you want to handle it on your website with paypal handing it on background few more steps need to be done.
+
+Update the checkout template which we assigned during Store module adding.
 Open `testwebsite.com/templates/codes/store_checkout.tpl` and this `testwebsite.com/templates/codes/store_review_order.tpl`. Copy them to your `checkout.tpl` with the following condition:
 ```
 {if $page == 'review_order'}
-store_review_order.tpl code here
+  store_review_order.tpl code here
 {else}
-store_checkout.tpl code here
+  store_checkout.tpl code here
 {/if}
 ```
+After clicking checkout button you will see the checkout page:
+
+![]()
+
+and after clicking Continue you will see the Review your order page:
 
 ![](review page here)
 
 
-We did a lot of copy pasting it was designed this way to allow you a full freedom in your website design. So you would just copy paste the components you want into your already created HTML structure. This way your integration with design happens very smooth and you can always refer to the bubbles code to see how thing are coded to be displayed. Having a set template and modifying it doesn't give you such a freedom in your design or requires weeks of efforts to make something look like it was part of your design. I made more than 200 websites with codes and I always finish essential job in one day, so later on I can only concentrate on unique features and work to code them.
+We did a lot of copy pasting it was designed this way to give you full freedom in your website design. So you would just copy paste the components you want into your already created HTML structure. This way your integration with design happens very smooth and you can always refer to the bubbles code to see how thing are coded to be displayed. Having a set template and modifying it doesn't give you such a freedom in your design or requires weeks of efforts to make something look like it was part of your design. I made more than 200 websites with codes and I always finish essential job in one day, so later on I can only concentrate on unique features and work to code them.
