@@ -20,7 +20,7 @@ _**Checkout page template**_ is the template that would be used as a checkout pa
 _**Product options**_ like size and color etc. could be added and stock management would be available for them.
 E.g. you can have 2 green Yeti SB6c bikes and 0 black ones, you can add green and black as colors and you'll be able to manage them.
 
-Adding a module is done.
+Click Add Module - you have a store.
 
 ## CMS area
 Lets look at the CMS. Firstly you can see the new Orders menu item was added.
