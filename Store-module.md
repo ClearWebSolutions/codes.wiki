@@ -47,5 +47,127 @@ handle the transaction via PayPal as well, but will lead you to your own checkou
 Shopping cart class is using PayPal class as a payment method, but you can write your own payment method class and use it instead.
 
 ## Page code
+Lets look at the `bikes.php` page code.
+Pretty much nothing changed there.
+
+In the `header.php` a small change was done:
+```
+$cart = new ShoppingCart();
+$smarty->assign_by_ref("cart",$cart);
+```
+Shopping cart class instance created and passed to smarty. It uses sessions to store shopping cart contents.
 
 ## Bubble code
+Lets start with moving the shopping cart bubble to the top of page. 
+In the `testwebsite.com/templates/header.tpl` the shopping cart bubble template was added.
+```
+{include file='codes/store_shopping_cart.tpl'}
+```
+inside we can find this code:
+```
+Items in cart: <span class="sc_items_ttl">{$cart->getTotalItems()}</span><br/>
+Total price: $<span class="sc_price_ttl">{$cart->getTotal()}</span><br/><br/>
+```
+that's all we need to move it to the page's `header.tpl` and comment out the include.
+```
+<div class="shopping_cart">
+	<span class="sc_items_ttl">{$cart->getTotalItems()}</span> - $<span class="sc_price_ttl">{$cart->getTotal()}</span> <a href="#">my cart</a>
+</div>
+```
+the result, but of course I assume you'll have a beautiful design for it already in place in your templates.
+![]()
+Now lets modify the `bike.tpl` to include the Add to cart button and form.
+We just need to open `testwebsite.com/templates/codes/store_add2cart.tpl` and add it's content to the appropriate place in our template.
+````
+	{assign var="id" value=$bikes->id}
+	{assign var="stock" value=$cart->loadStock($id)}
+
+	<div class="store_options">
+
+		{if $stock->unique_options.color|@count}
+		color
+		<select option="color" pid="{$id}">
+				{section name=option loop=$stock->unique_options.color|@count}
+						<option {if $stock->entries[0].color==$stock->unique_options.color[option]}selected="selected"{/if}>{$stock->unique_options.color[option]}</option>
+				{/section}
+		</select><br/>
+		{/if}
+
+			{if $stock->unique_options.size|@count}
+		size
+		<select option="size" pid="{$id}">
+				{section name=option loop=$stock->unique_options.size|@count}
+						<option {if $stock->entries[0].size==$stock->unique_options.size[option]}selected="selected"{/if}>{$stock->unique_options.size[option]}</option>
+				{/section}
+		</select><br/>
+		{/if}
+
+			
+
+	</div>
+	<div class="store_qty">Quantity: <input type="text" id="qty{$id}" class="qty" pid="{$id}" value="1"/></div>
+	<div class="store_price">$<span id="ttl_price{$id}">{$stock->entries[0].price}</span></div>
+	<div class="store_add">
+		{if $stock->qty}<a href="javascript:" class="add2cart" pid="{$id}">Add to cart</a>{else}Out of Stock{/if}
+	</div>
+	<input type="hidden" id="price{$id}" value="{$stock->entries[0].price}"/>
+```
+first line is all I changed everything else is just a copy from `store_add2cart.tpl` since our card is defined in header.php we always have it's instance in any template. And we just need to assign the $id to the bike we are displaying like shown below.
+```
+{assign var="id" value=$bikes->id}
+```
+![](add2cart added)
+If you will click add to cart link now the header shopping cart automatically gets updated.
+
+Next thing we need to do is to create the shopping cart page itself, I assume you have some template that shows how you want that page to look. Assuming you created the page cart.php and assigned it to render the cart.tpl template like this:
+```
+<?php
+include("header.php");
+
+$smarty->assign("page","cart");
+
+$smarty->display("cart.tpl");
+?>
+```
+In `cart.tpl` copy the code from `testwebsite.com/templates/codes/store_shopping_cart.tpl` 
+```
+{section name=i loop=$cart->items|@count}
+			<div class="sc_item" pid="{$cart->items[i]->product->id}">
+				<a href="bikes.php?bikes_id={$cart->items[i]->product->id}"><img src="{$cart->items[i]->product->galleries.0->imgs.0.url.admin}" border="0"/></a><br/>
+				<a href="bikes.php?bikes_id={$cart->items[i]->product->id}">{$cart->items[i]->product->title}</a><br/>
+				<div class="sc_details">
+					{section name=j loop=$cart->items[i]->options|@count}
+						{$cart->items[i]->options[j].name|ucfirst}: {$cart->items[i]->options[j].value}
+						<br/>
+					{/section}
+					<a href="javascript:" class="sc_delete" pid="{$cart->items[i]->product->id}">Delete item</a>
+					<input type="text" value="{$cart->items[i]->qty}" class="sc_qty" pid="{$cart->items[i]->product->id}" original="{$cart->items[i]->qty}" sci="{$smarty.section.i.index}"/>x $<span class="sc_item_price" pid="{$cart->items[i]->product->id}">{$cart->items[i]->price}</span> <b>= $<span class="sc_item_ttl" pid="{$cart->items[i]->product->id}">{$cart->items[i]->price*$cart->items[i]->qty}</span></b>
+				</div>
+			</div>
+		{/section}
+		<div class="sc_total">
+			TOTAL: $<span class="sc_ttl">{$cart->getTotal()}</span><br/><br/>
+			<a href="store.api.php?action=CheckOut" class="btn">Checkout</a><br/><br/>
+			- or -<br/><br/>
+			<a href="store.api.php?action=ExpressPayPalCheckout"><img src="https://www.paypal.com/en_US/i/btn/btn_xpressCheckout.gif"/></a><br/>
+		</div>
+```
+Finally add the link to `cart.php` in your header where you already added my cart text.
+This becomes your cart details page where person can see what he ordered and proceed to checkout.
+
+![](cart details)
+
+Last step would be to update the checkout template which we assigned during Store module adding.
+Open `testwebsite.com/templates/codes/store_checkout.tpl` and this `testwebsite.com/templates/codes/store_review_order.tpl`. Copy them to your `checkout.tpl` with the following condition:
+```
+{if $page == 'review_order'}
+store_review_order.tpl code here
+{else}
+store_checkout.tpl code here
+{/if}
+```
+
+![](review page here)
+
+
+We did a lot of copy pasting it was designed this way to allow you a full freedom in your website design. So you would just copy paste the components you want into your already created HTML structure. This way your integration with design happens very smooth and you can always refer to the bubbles code to see how thing are coded to be displayed. Having a set template and modifying it doesn't give you such a freedom in your design or requires weeks of efforts to make something look like it was part of your design. I made more than 200 websites with codes and I always finish essential job in one day, so later on I can only concentrate on unique features and work to code them.
