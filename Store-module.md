@@ -44,7 +44,7 @@ handle the transaction via PayPal as well, but will lead you to your own checkou
 
 ![](http://www.codescms.com/imgs/store_checkout1.png)
 
-Shopping cart class is using PayPal class as a payment method, you can write your own class and use whichever payment method you want.
+Shopping cart class is using PayPal class as a payment method, but you can write your own payment method class and use it instead.
 
 ## Page code
 
