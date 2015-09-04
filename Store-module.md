@@ -35,7 +35,7 @@ You can manage your entire stock and pricing here. It gets updated as orders com
 
 ## Bubble
 Going to `testwesbite.com/bikes.php` shows us 2 new bubbles.
-One is the shopping cart which you would see on the left, all bubbles located on the left would be present on every page of the website. And you can see that the Complex Object Bikes bubble was added again, because it has the new functionality which you can copy the order input field for quantity, price and add to cart button or out of stock message. Custom properties could be selected as well. JavaScript popup displays and tells if the select options combination is out of stock, so you can adjust that to do whatever you need.
+One is the shopping cart which you would see on the left, all bubbles located on the left would be present on every page of the website. And you can see that the Complex Object Bikes bubble was added again, because it has the new functionality which you can copy - the order input field for quantity, price, add to cart button or out of stock message. Custom properties could be selected as well. JavaScript popup displays and tells if the select options combination is out of stock, so you can adjust that to do whatever you need.
 
 ![](http://www.codescms.com/imgs/store_bubbles.png)
 
