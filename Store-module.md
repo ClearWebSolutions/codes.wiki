@@ -164,7 +164,7 @@ This becomes your cart details page where person can see what he ordered and pro
 ![](http://www.codescms.com/imgs/store_sc.png)
 
 Clicking the PayPal button will redirect to PayPal where the user can finish his transaction.
-However if you want to handle it on your website with paypal handing it on background few more steps need to be done.
+However if you want to handle it on your website with PayPal handling it on background few more steps need to be done.
 
 Update the checkout template which we assigned during Store module adding.
 Open `testwebsite.com/templates/codes/store_checkout.tpl` and this `testwebsite.com/templates/codes/store_review_order.tpl`. Copy them to your `checkout.tpl` with the following condition:
