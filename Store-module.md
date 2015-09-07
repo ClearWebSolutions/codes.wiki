@@ -177,11 +177,22 @@ Open `testwebsite.com/templates/codes/store_checkout.tpl` and this `testwebsite.
 ```
 After clicking checkout button you will see the checkout page:
 
-![]()
+![](http://www.codescms.com/imgs/store_checkout.tpl)
 
 and after clicking Continue you will see the Review your order page:
 
-![](review page here)
+![](http://www.codescms.com/imgs/store_review.tpl)
 
+Clicking the Place Order would finish the checkout process and return the "thank you" or error message.
+The way those messages are handled is up to you.
+To go through the transaction you can use sandbox.paypal.com register there and read how it works in `testwebsite.com/class/base/PayPal.php` class you have all the PayPal test API credentials which after testing you can replace with the ones of your client.
 
-We did a lot of copy pasting it was designed this way to give you full freedom in your website design. So you would just copy paste the components you want into your already created HTML structure. This way your integration with design happens very smooth and you can always refer to the bubbles code to see how thing are coded to be displayed. Having a set template and modifying it doesn't give you such a freedom in your design or requires weeks of efforts to make something look like it was part of your design. I made more than 200 websites with codes and I always finish essential job in one day, so later on I can only concentrate on unique features and work to code them.
+Lets go back to the `testwebsite.com/admin/` and Look at the Orders. You can see a new order was added:
+
+![]()
+
+and clicking the details icon will display more deails about the order:
+
+![]()
+
+We did a lot of copy pasting, it was designed this way, to give you full freedom in your website design. So you would just copy paste the components you want into your already created HTML templates from the bubbles templates we provide. This way your integration with design happens very smooth and you can always refer to the bubbles code to see how thing are coded to be displayed. Having a set template and modifying it doesn't give you such a freedom in your design or requires weeks of efforts to make something look like it was part of your design. I made a few hundred websites with codes and I always finish essential job in one day, so later on I can concentrate only on unique features and work to code them.
