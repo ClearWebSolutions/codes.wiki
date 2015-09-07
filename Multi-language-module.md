@@ -7,7 +7,7 @@ In Add Module dropdown select Multi-Language. Add the languages you need.
 ![]()
 
 ## CMS area
-Surprise, all of your content and modules automatically have the languages we added above. You don't need to change anything in your code.
+All of your content and modules automatically have the languages we added above. You don't need to change anything in your code.
 
 ![]()
 
@@ -15,6 +15,10 @@ and you can manage your languages under the Setting menu of the CMS:
 
 ![]()
 
+additionally you get the Vocabulary module where you can add constants or some often used words, say button labels.
+You would translate them in all languages and use inside your code as `$settings->vocabulary.label`
+
+![]()
 
 ## Bubble
 The bubble is seen not only on the first page, but on any page. Reason is it provides the switch to another language. Just click. Since codes comes with Apache .htaccess it takes care of the URL parsing and redirects and the 
