@@ -1,4 +1,4 @@
-Friendly URLs come with codes implemented via Apache .htaccess file.
+Friendly URLs come with codes implemented via Apache .htaccess file rewrite engine.
 You have to enable hidden files to see it.
 
 Once Apache finds this file in your webserver folder e.g. `public_html` it would automatically apply the URL rewrite engine rules.
