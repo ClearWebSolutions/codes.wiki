@@ -189,10 +189,10 @@ To go through the transaction you can use sandbox.paypal.com register there and 
 
 Lets go back to the `testwebsite.com/admin/` and Look at the Orders. You can see a new order was added:
 
-![]()
+![](http://www.codescms.com/imgs/store_orders.tpl)
 
 and clicking the details icon will display more deails about the order:
 
-![]()
+![](http://www.codescms.com/imgs/store_order_details.tpl)
 
 We did a lot of copy pasting, it was designed this way, to give you full freedom in your website design. So you would just copy paste the components you want into your already created HTML templates from the bubbles templates we provide. This way your integration with design happens very smooth and you can always refer to the bubbles code to see how thing are coded to be displayed. Having a set template and modifying it doesn't give you such a freedom in your design or requires weeks of efforts to make something look like it was part of your design. I made a few hundred websites with codes and I always finish essential job in one day, so later on I can concentrate only on unique features and work to code them.
