@@ -13,7 +13,7 @@ Making the database table bikes, writing a class, writing the CMS to manage thes
 Well, not anymore.
 ## Adding module
 We have a module called Complex Object which is designed to do exactly that.
-In the Master Area for testwebsite.com lets add 2 pages, one would be called bikes.php other one would be called
+In the Master Area for testwebsite.com let's add 2 pages, one would be called bikes.php other one would be called
 bike.php. Those pages would be connected to the appropriate views shown above.
 For the bikes.php page click plus sign next to the Modules and pick Complex Object.
 
@@ -25,7 +25,7 @@ _**Title**_ would be used as a class name and the title of the admin menu.
 
 _**Database table**_ is obvious.
 
-Now lets start adding properties for our Bike object.
+Now let's start adding properties for our Bike object.
 
 I have identified the following: brand, model, frame material, suspension, description, category and gallery of images.
 
@@ -126,7 +126,7 @@ Else we'll just display all the bikes. Pagination is already built in.
 What you can already see is that the categories selection is hidden from the view, because once you click a category it gets passed in the $_REQUEST and $bikes->getAll(); knows how to handle it.
 
 However I want bikes.php to go to bike.php?bike_id=XX for particular bike details. 
-Lets move that code from bikes.php to bike.php
+Let's move that code from bikes.php to bike.php
 ```
 <?php
 include("header.php");
@@ -142,7 +142,7 @@ $smarty->display("bike.tpl");
 ```
 
 ## Bubble code
-As we adjusted the page code, lets copy the bubble code right to the page's template and remove the bubbles.
+As we adjusted the page code, let's copy the bubble code right to the page's template and remove the bubbles.
 If we go to `~/testwebsite.com/templates/header.tpl` we'll see the bike module bubble was added to the template.
 ```
 {if $page=='bikes'}{include file='codes/co_bikes.tpl'}{/if}
@@ -151,7 +151,7 @@ Going to the bubble code `~/testwebsite.com/templates/codes/co_bikes.tpl` we can
 ```
 {include file='codes/categories.tpl' category_name="categories" category_title="Categories" categories=$categories}
 ```
-Lets move the categories to our template since we don't have subcategories we'll just move this:
+Let's move the categories to our template since we don't have subcategories we'll just move this:
 ```
 {section name=i loop=$categories|@count}
      <a href="?categories={$categories[i].id}">{$categories[i].title}</a>
@@ -170,7 +170,7 @@ Moving the `co_bikes.tpl` listing code to the template makes our page fully dyna
 ![](http://www.codescms.com/imgs/co_bikes_list.png)
 
 In the same manner moving the code to bike.tpl for displaying the detailed bike description.
-`testwebsite.com/templates/codes/co_bikes_details.tpl` has the code to display details of the particularly selected bike. Lets move this code to bike.tpl placing each items in the appropriate place of HTML template.
+`testwebsite.com/templates/codes/co_bikes_details.tpl` has the code to display details of the particularly selected bike. Let's move this code to bike.tpl placing each items in the appropriate place of HTML template.
 
 ```
 <div class="bike_title">
@@ -219,4 +219,4 @@ makes that page work:
 
 ![](http://www.codescms.com/imgs/co_bike_details2.png)
 
-With this part done, lets see how to convert this bikes website to a store by adding a [store module](https://github.com/ClearWebSolutions/codes/wiki/Store-module).
+With this part done, let's see how to convert this bikes website to a store by adding a [store module](https://github.com/ClearWebSolutions/codes/wiki/Store-module).
