@@ -1,7 +1,7 @@
 ![tag alt](http://codescms.com/imgs/architecture.png)
 
 CodesCMS is not just CMS. That's why it's called codes most of the times.
-It does multiple things. Lets look at the image above.
+It does multiple things. Let's look at the image above.
 Left side is your Master Area. It's where the webmaster develops a website, adds pages and modules.
 The right side represents the result of the left side work - the website itself with CMS.
 
