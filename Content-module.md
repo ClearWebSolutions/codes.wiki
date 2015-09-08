@@ -20,7 +20,7 @@ This page is template? The page can only be a template if it has a parent. It me
 
 Amount of editing zones this page has. We have two, the Main text and the Side text. Once you change dropdown to 2 their titles would be asked, those titles are used in website CMS to name the associated editors.
 
-Lastly there is an option to add a gallery right along with Content module, it is handy if, say, you have a rotating banner and couple areas of text. So you don't have to add gallery module separately. Again for simplicity we will omit this option.
+Lastly, there is an option to add a gallery right along with Content module, it is handy, if say, you have a rotating banner and couple areas of text. So you don't have to add gallery module separately. Again for simplicity we will omit this option.
 
 ## Bubble
 If you filled the form and clicked Add Module you should be able to see Content module bubble added to the page of the website you were applying the module to.
