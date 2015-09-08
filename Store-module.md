@@ -1,4 +1,4 @@
-We have created a catalog of bikes in the [Complex Object module tutorial] (https://github.com/ClearWebSolutions/codes/wiki/Complex-Object-module). Lets convert this catalog into an online store.
+We have created a catalog of bikes in the [Complex Object module tutorial] (https://github.com/ClearWebSolutions/codes/wiki/Complex-Object-module). Let's convert this catalog into an online store.
 ## Adding module
 In your codes Master Area select the `testwebsite.com` and pick a page `bikes.php` it's the page that we use to list all the bikes. Next to the Module click the plus sign and select Store from the dropdown menu.
 You will see the following form.
@@ -23,7 +23,7 @@ E.g. you can have 2 green Yeti SB6c bikes and 0 black ones, you can add green an
 Click Add Module - you have a store.
 
 ## CMS area
-Lets look at the CMS. Firstly you can see the new Orders menu item was added.
+Let's look at the CMS. Firstly you can see the new Orders menu item was added.
 
 ![](http://www.codescms.com/imgs/store_cms_orders.png)
 
@@ -47,7 +47,7 @@ handle the transaction via PayPal as well, but will lead you to your own checkou
 Shopping cart class is using PayPal class as a payment method, but you can write your own payment method class and use it instead.
 
 ## Page code
-Lets look at the `bikes.php` page code.
+Let's look at the `bikes.php` page code.
 Pretty much nothing changed there.
 
 In the `header.php` a small change was done:
@@ -58,7 +58,7 @@ $smarty->assign_by_ref("cart",$cart);
 Shopping cart class instance created and passed to smarty. It uses sessions to store shopping cart contents.
 
 ## Bubble code
-Lets start with moving the shopping cart bubble to the top of page. 
+Let's start with moving the shopping cart bubble to the top of page. 
 In the `testwebsite.com/templates/header.tpl` the shopping cart bubble template was added.
 ```
 {include file='codes/store_shopping_cart.tpl'}
@@ -78,7 +78,7 @@ the result could be seen below, I assume you'll have a beautiful design for it a
 
 ![](http://www.codescms.com/imgs/store_header.png)
 
-Now lets modify the `bike.tpl` to include the "Add to cart" button and options form with colors, quantity and size.
+Now let's modify the `bike.tpl` to include the "Add to cart" button and options form with colors, quantity and size.
 We just need to open `testwebsite.com/templates/codes/store_add2cart.tpl` and add it's content to the appropriate place in our bike details page template (`bike.tpl`).
 ````
 	{assign var="id" value=$bikes->id}
@@ -125,7 +125,7 @@ I hope your design looks better :)
 
 If you click "Add to cart" link now the header shopping cart automatically gets updated.
 
-Next thing we need to do is to create the shopping cart page itself, I assume you have some template that shows how you want that page to look. Lets create the page `cart.php` and assign it to render the `cart.tpl` template like this:
+Next thing we need to do is to create the shopping cart page itself, I assume you have some template that shows how you want that page to look. Let's create the page `cart.php` and assign it to render the `cart.tpl` template like this:
 ```
 <?php
 include("header.php");
@@ -187,7 +187,7 @@ Clicking the Place Order would finish the checkout process and return the "thank
 The way those messages are handled is up to you.
 To go through the transaction you can use sandbox.paypal.com register there and read how it works in `testwebsite.com/class/base/PayPal.php` class you have all the PayPal test API credentials which after testing you can replace with the ones of your client.
 
-Lets go back to the `testwebsite.com/admin/` and Look at the Orders. You can see a new order was added:
+Let's go back to the `testwebsite.com/admin/` and Look at the Orders. You can see a new order was added:
 
 ![](http://www.codescms.com/imgs/store_orders.png)
 
