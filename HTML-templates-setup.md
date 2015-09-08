@@ -1,5 +1,5 @@
 I assume you have HTML/CSS/JavaScript pages already designed and coded.
-Lets convert them to [smarty](http://www.smarty.net/) templates. It's quite quick.
+Let's convert them to [smarty](http://www.smarty.net/) templates. It's quite quick.
 Goto your newly created project's template folder `~/htdocs/testwebsite.com/templates/`
 You'll see 
 ```
