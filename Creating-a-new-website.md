@@ -7,7 +7,7 @@ If you have completed the [installation instructions](https://github.com/ClearWe
 ![codes codesCMS MasterArea] (http://codescms.com/imgs/1.png)
 
 In top right corner click 'new website' link and fill in the website name (e.g. `testwebsite.com`) and database name
-(e.g. `testwebsite`), lets keep the DB_PREFIX empty.
+(e.g. `testwebsite`), let's keep the DB_PREFIX empty.
 
 ![codes codesCMS new website dialog] (http://codescms.com/imgs/new_website.png)
 
