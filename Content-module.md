@@ -1,7 +1,7 @@
 Pages need some content here or there, whether it's an HTML or plain text.
 To manage such content we use Content module.
 
-Lets assume you have a simple page layout like this:
+Let's assume you have a simple page layout like this:
 
 ![](http://www.codescms.com/imgs/content_layout.png)
 
