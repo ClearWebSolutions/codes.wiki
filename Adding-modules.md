@@ -6,7 +6,7 @@ In the 'Modules' column click the '+' sign, you'll see a dropdown with a list of
 
 All modules description and overview is available [here](https://github.com/ClearWebSolutions/codes/wiki/Modules-Overview)
 
-Lets add some simple module like Gallery, to manage a gallery of images on this page.
+Let's add some simple module like Gallery, to manage a gallery of images on this page.
 
 Few questions it asks is how to call the menu item in website's CMS, so we'll enter `Home gallery`
 
@@ -25,10 +25,10 @@ After that just click 'Add Module' and you'll see the gallery module was added t
 
 You can even select it and edit it.
 
-So as we added the module lets see what it did and how it works.
+So as we added the module let's see what it did and how it works.
 
 ### CMS part
-First of all lets go to our website's CMS and see what's going on there:
+First of all let's go to our website's CMS and see what's going on there:
 `http://localhost/testwebsite.com/admin`
 ```
 u: admin
@@ -40,7 +40,7 @@ You can see that the 'Home gallery' menu was added. Inside you have a way to add
 ![code gallery module CMS] (http://www.codescms.com/imgs/gallery_cms.png)
 
 ### Page
-Now lets go to the actual `index.php` page and see how the gallery was added there.
+Now let's go to the actual `index.php` page and see how the gallery was added there.
 
 ![codes gallery bubble] (http://www.codescms.com/imgs/bubble_gallery.png)
 
